@@ -1,0 +1,1390 @@
+{
+  "versione": "2.0",
+  "aggiornato_al": "dicembre 2026",
+  "note": "Pacchetti settore per la modalità locale. Ogni voce è una frase pronta: minuscola, senza punto finale, così entra nei modelli senza errori di concordanza. Il campo «categoria» decide le regole da rispettare: generale, alcolici, lusso, sanitario.",
+  "categorie": {
+    "generale": "Nessuna regola speciale oltre a quelle di Instagram.",
+    "alcolici": "Solo maggiorenni. Niente inviti a bere troppo o a guidare dopo aver bevuto. Puntare su atmosfera, tecnica, musica, ospiti e dietro le quinte, rispettando le norme italiane sulla pubblicità degli alcolici.",
+    "lusso": "Tono elegante e misurato. Niente offerte, sconti o promozioni aggressive. Raccontare artigianalità, materiali, storia, persone e processo.",
+    "sanitario": "Contenuti informativi ed educativi, mai attrattivi. Niente promesse di guarigione o di risultati, niente sconti, niente prima e dopo, niente testimonianze o pazienti riconoscibili, niente diagnosi. Obiettivo «vendere» diventato «informare e farsi conoscere»."
+  },
+  "settori": [
+    {
+      "id": "pasticceria-panificio",
+      "nome": "Pasticceria e panificio",
+      "categoria": "generale",
+      "sinonimi": ["pasticceria", "pasticcere", "panificio", "forno", "pane", "dolci", "torte", "lievitati", "cornetti", "biscotti", "colazione", "croissant", "cioccolato"],
+      "parole_chiave": ["lievito madre", "impasto", "crema pasticcera", "teglia", "vetrina", "ordinazione", "pasta sfoglia", "forno a legna"],
+      "problemi": [
+        "la torta cercata all'ultimo minuto quasi mai è disponibile",
+        "il pane comprato la mattina è già duro la sera",
+        "il dolce su ordinazione costa più di quanto il cliente immaginava",
+        "le decorazioni si rovinano durante il trasporto",
+        "la scelta in vetrina è troppa e il cliente non sa da dove iniziare"
+      ],
+      "dubbi": [
+        "«Il dolce fatto in casa è sempre più buono»",
+        "«Il burro si sente, quindi è meglio evitarlo»",
+        "«Il pane integrale è sempre più sano»",
+        "«Se è artigianale, dura di più»",
+        "«La pasta sfoglia si prepara in dieci minuti»"
+      ],
+      "momenti": [
+        { "mesi": [11, 12], "testo": "a dicembre le ordinazioni per le feste si chiudono a metà novembre" },
+        { "mesi": [3, 4], "testo": "a Pasqua la colomba si prenota con tre settimane di anticipo" },
+        { "mesi": [5, 6], "testo": "tra maggio e giugno iniziano comunioni, battesimi e matrimoni" },
+        { "mesi": [9], "testo": "a settembre ripartono le colazioni dopo le ferie" },
+        { "mesi": [1, 2], "testo": "a gennaio si lavora sulle torte piccole e sulle feste in casa" }
+      ],
+      "dietro": [
+        "l'impasto che riposa dalle cinque del mattino",
+        "la teglia imburrata a mano, una per una",
+        "il campione di crema assaggiato prima di ogni infornata",
+        "lo scarto di una torta rifatta tre volte",
+        "il quaderno con le ordinazioni scritte a penna"
+      ],
+      "prodotti": [
+        "la torta su ordinazione",
+        "il pane a lievitazione naturale",
+        "la colazione con cornetti caldi",
+        "i biscotti da regalo",
+        "il dolce personalizzato per le feste"
+      ],
+      "prima_dopo": [
+        { "prima": "una torta ordinata all'ultimo minuto e decorata di fretta", "dopo": "la stessa torta prenotata con una settimana di anticipo" },
+        { "prima": "un impasto che non lievita", "dopo": "lo stesso impasto con la temperatura giusta" },
+        { "prima": "la vetrina piena e disordinata del lunedì", "dopo": "la vetrina del sabato, con sei prodotti scelti" }
+      ]
+    },
+    {
+      "id": "ristorazione",
+      "nome": "Ristorazione",
+      "categoria": "generale",
+      "sinonimi": ["ristorante", "trattoria", "osteria", "cucina", "chef", "pizzeria", "pizza", "bistrot", "tavola calda", "catering", "menu", "sala", "enoteca"],
+      "parole_chiave": ["menu", "materia prima", "fornello", "servizio", "prenotazione", "piatto", "cantina", "mise en place"],
+      "problemi": [
+        "il tavolo prenotato alle 20 arriva alle 20.40 e la sala va in ritardo",
+        "il piatto arriva diverso da come il cliente lo immaginava",
+        "le porzioni sembrano piccole per il prezzo scritto nel menu",
+        "il menu cambia ogni settimana e il cliente non trova più il piatto che amava",
+        "le uniche due voci senza glutine e vegetariane sono sempre le stesse"
+      ],
+      "dubbi": [
+        "«In pizzeria il forno a legna fa tutto, il resto è marketing»",
+        "«Se il pesce è fresco, si capisce dal prezzo»",
+        "«Il menu del giorno è roba avanzata del giorno prima»",
+        "«Uno chef bravo non sbaglia mai un piatto»",
+        "«La carta dei vini serve solo a chi se ne intende»"
+      ],
+      "momenti": [
+        { "mesi": [11, 12], "testo": "a dicembre le cene aziendali si prenotano a ottobre e la sala lavora doppio" },
+        { "mesi": [2], "testo": "a febbraio arrivano le prenotazioni per la cena di San Valentino" },
+        { "mesi": [5, 6], "testo": "tra maggio e giugno iniziano battesimi, comunioni e cene all'aperto" },
+        { "mesi": [8], "testo": "ad agosto la città si svuota e i clienti sono quasi tutti turisti" },
+        { "mesi": [9, 10], "testo": "a settembre tornano i piatti di stagione e le tavolate di gruppo" }
+      ],
+      "dietro": [
+        "la lista delle prenotazioni con gli orari scritti a mano",
+        "il piatto provato tre volte prima di entrare in menu",
+        "la cassa di verdure scartate perché non erano all'altezza",
+        "il cambio di turno tra cucina e sala alle 19.30",
+        "il quaderno con le allergie segnalate dai clienti"
+      ],
+      "prodotti": [
+        "il menu degustazione",
+        "il piatto del giorno a mezzogiorno",
+        "la cena per gruppi e compleanni",
+        "il servizio catering fuori sede",
+        "la carta dei vini in abbinamento"
+      ],
+      "prima_dopo": [
+        { "prima": "un menu scritto di getto con sei piatti simili", "dopo": "lo stesso menu ridotto a quattro piatti distinti" },
+        { "prima": "un tavolo da sei servito in ordine sparso", "dopo": "lo stesso tavolo servito con i piatti caldi insieme" },
+        { "prima": "una prenotazione presa al telefono senza note", "dopo": "la stessa prenotazione con allergie e orario scritti" }
+      ]
+    },
+    {
+      "id": "parrucchiere",
+      "nome": "Parrucchiere",
+      "categoria": "generale",
+      "sinonimi": ["parrucchiere", "parrucchiera", "salone", "capelli", "taglio", "colore", "piega", "barbiere", "hair stylist", "extension", "balayage", "schiariture"],
+      "parole_chiave": ["taglio", "colore", "schiariture", "piega", "shampoo", "phon", "forbici", "decolorazione", "lunghezze"],
+      "problemi": [
+        "il colore chiesto con una foto non si ottiene in una sola seduta",
+        "dopo la decolorazione i capelli si spezzano e il cliente se ne accorge a casa",
+        "la piega dura due giorni e il cliente pensa che sia colpa del salone",
+        "l'appuntamento salta all'ultimo minuto e la giornata resta con un buco",
+        "il cliente non sa quanto tempo serve per un colore importante"
+      ],
+      "dubbi": [
+        "«Con una foto il parrucchiere capisce subito cosa voglio»",
+        "«Il colore dura di più se lo lavo tutti i giorni»",
+        "«Il taglio corto richiede meno manutenzione»",
+        "«Le schiariture rovinano sempre i capelli»",
+        "«Se il salone costa poco, il risultato è lo stesso»"
+      ],
+      "momenti": [
+        { "mesi": [4, 5], "testo": "tra aprile e maggio si prenotano le schiariture per l'estate" },
+        { "mesi": [6, 7, 8], "testo": "d'estate sole e mare cambiano il colore e servono ritocchi" },
+        { "mesi": [9], "testo": "a settembre ripartono tagli e cambi di look dopo le ferie" },
+        { "mesi": [11, 12], "testo": "a dicembre le pieghe per le feste si prenotano a novembre" },
+        { "mesi": [1, 2], "testo": "a gennaio si lavora sui recuperi dopo le feste" }
+      ],
+      "dietro": [
+        "la ciocca di prova tenuta sotto il colore con il cronometro",
+        "i bigodini arrotolati uno per uno sulla nuca",
+        "il carrello pulito tra un cliente e l'altro",
+        "la formula del colore pesata in grammi",
+        "la scheda del cliente con la data dell'ultimo ritocco"
+      ],
+      "prodotti": [
+        "il taglio con piega",
+        "il colore con schiariture",
+        "il trattamento ricostruttivo",
+        "la piega per una serata",
+        "l'abbonamento per i ritocchi"
+      ],
+      "prima_dopo": [
+        { "prima": "un colore fatto tutto in una volta su capelli indeboliti", "dopo": "lo stesso colore diviso in due sedute a distanza di un mese" },
+        { "prima": "una piega fatta con il phon bollente e senza protezione", "dopo": "la stessa piega con il calore più basso e il siero" },
+        { "prima": "un taglio deciso dal cliente in base alla foto", "dopo": "lo stesso taglio adattato alla forma del viso" }
+      ]
+    },
+    {
+      "id": "estetica",
+      "nome": "Estetica e centro benessere",
+      "categoria": "generale",
+      "sinonimi": ["estetista", "centro estetico", "estetica", "ceretta", "massaggio", "viso", "microblading", "ciglia", "unghie", "nail", "spa", "benessere"],
+      "parole_chiave": ["ceretta", "pulizia viso", "manicure", "laminazione", "lampada", "siero", "pressoterapia", "scrub"],
+      "problemi": [
+        "il trattamento promesso in un'ora ne richiede tre",
+        "dopo la ceretta restano i peli incarniti e il cliente incolpa il centro",
+        "il cliente prenota la pulizia viso e si presenta truccato",
+        "le unghie in gel si staccano dopo una settimana",
+        "il cliente cambia centro perché non sa cosa è incluso nel prezzo"
+      ],
+      "dubbi": [
+        "«La ceretta fa ricrescere i peli più spessi»",
+        "«Con il fondotinta non serve la protezione solare»",
+        "«Il gel rovina l'unghia naturale»",
+        "«Se una crema brucia, sta funzionando»",
+        "«Il massaggio serve solo a rilassarsi»"
+      ],
+      "momenti": [
+        { "mesi": [5, 6], "testo": "tra maggio e giugno si prenotano cerette e trattamenti prima delle vacanze" },
+        { "mesi": [7, 8], "testo": "ad agosto il sole chiede trattamenti più delicati sul viso" },
+        { "mesi": [9, 10], "testo": "a settembre si recupera la pelle dopo l'estate" },
+        { "mesi": [11, 12], "testo": "a dicembre i pacchetti regalo si preparano in anticipo" },
+        { "mesi": [1], "testo": "a gennaio arrivano le richieste di trattamenti corpo dopo le feste" }
+      ],
+      "dietro": [
+        "i ferri sterilizzati uno per uno davanti al cliente",
+        "la scheda con il tipo di pelle e i prodotti già usati",
+        "il test del prodotto fatto sull'avambraccio",
+        "la lampada pulita dopo ogni manicure",
+        "la cera portata alla temperatura giusta con il termometro"
+      ],
+      "prodotti": [
+        "la ceretta completa",
+        "la pulizia viso profonda",
+        "la manicure con gel",
+        "il massaggio drenante",
+        "il pacchetto regalo"
+      ],
+      "prima_dopo": [
+        { "prima": "una ceretta fatta senza controllare la temperatura della cera", "dopo": "la stessa ceretta con la cera a 40 gradi e il test sul polso" },
+        { "prima": "una pulizia viso con cinque prodotti nuovi in un colpo", "dopo": "la stessa pulizia con un prodotto solo, provato prima" },
+        { "prima": "unghie in gel staccate dopo una settimana", "dopo": "le stesse unghie preparate con la lima e il primer" }
+      ]
+    },
+    {
+      "id": "palestra-personal-trainer",
+      "nome": "Palestra e personal trainer",
+      "categoria": "generale",
+      "sinonimi": ["palestra", "personal trainer", "allenamento", "fitness", "sala pesi", "crossfit", "yoga", "pilates", "functional", "coach", "istruttore"],
+      "parole_chiave": ["scheda", "squat", "serie", "recupero", "riscaldamento", "mobilità", "carico", "panca"],
+      "problemi": [
+        "la scheda copiata da internet non tiene conto della schiena",
+        "il cliente salta il riscaldamento e si fa male alla terza serie",
+        "i risultati arrivano dopo otto settimane e in tre il cliente smette",
+        "alle 19 la sala è piena e gli attrezzi si contendono",
+        "il cliente confronta i suoi carichi con quelli di chi si allena da dieci anni"
+      ],
+      "dubbi": [
+        "«Più peso significa più risultati»",
+        "«Se non sudo, non ho lavorato»",
+        "«I muscoli diventano grasso quando smetti»",
+        "«Le macchine sono più sicure dei pesi liberi»",
+        "«Tre volte a settimana bastano per la pancia piatta in un mese»"
+      ],
+      "momenti": [
+        { "mesi": [1], "testo": "a gennaio la sala si riempie e a marzo resta un terzo" },
+        { "mesi": [3, 4], "testo": "dopo Pasqua ripartono le richieste di rimessa in forma" },
+        { "mesi": [5, 6], "testo": "tra maggio e giugno arrivano le richieste dell'ultimo minuto prima dell'estate" },
+        { "mesi": [9], "testo": "a settembre riparte la stagione e si riempiono i corsi" },
+        { "mesi": [12], "testo": "a dicembre si fanno i conti con l'anno e si prenota gennaio" }
+      ],
+      "dietro": [
+        "la scheda cartacea con le correzioni a penna",
+        "i dischi caricati uno per uno sulla barra",
+        "il tappetino pulito dopo ogni cliente",
+        "la spalla testata prima di iniziare la serie",
+        "il cronometro della pausa sempre in vista"
+      ],
+      "prodotti": [
+        "la scheda personalizzata",
+        "il pacchetto da dieci lezioni",
+        "il piccolo gruppo",
+        "la valutazione posturale",
+        "il programma per chi lavora seduto"
+      ],
+      "prima_dopo": [
+        { "prima": "una scheda con dieci esercizi scelti a caso", "dopo": "la stessa scheda con quattro esercizi e una progressione" },
+        { "prima": "uno squat con il peso caricato subito", "dopo": "lo stesso squat con due settimane di tecnica a corpo libero" },
+        { "prima": "un cliente che si allena cinque giorni e smette", "dopo": "lo stesso cliente con tre giorni che riesce a tenere" }
+      ]
+    },
+    {
+      "id": "fotografia",
+      "nome": "Fotografia",
+      "categoria": "generale",
+      "sinonimi": ["fotografo", "fotografia", "matrimonio", "ritratti", "still life", "reportage", "studio fotografico", "foto di prodotto", "shooting", "video", "editing"],
+      "parole_chiave": ["luce", "obiettivo", "raw", "foglio", "ritocco", "set", "flash", "tempi", "selezione"],
+      "problemi": [
+        "il cliente chiede le foto naturali e poi sceglie quelle più ritoccate",
+        "le foto di prodotto devono rispettare il colore reale del capo",
+        "il matrimonio si prenota con un anno di anticipo e nessuno lo sa",
+        "la consegna slitta perché un file si è perso nel backup",
+        "il cliente porta cinquanta riferimenti e ne vuole uno solo"
+      ],
+      "dubbi": [
+        "«Con un telefono buono non serve il fotografo»",
+        "«Il ritocco serve a nascondere i difetti»",
+        "«Le foto in studio sono per forza artificiali»",
+        "«Basta scattare tanto e qualcuna verrà bene»",
+        "«Il prezzo si conta a foto»"
+      ],
+      "momenti": [
+        { "mesi": [5, 6, 7, 8, 9], "testo": "da maggio a settembre è stagione di matrimoni e le date si chiudono un anno prima" },
+        { "mesi": [11, 12], "testo": "tra novembre e dicembre si gira lo still life per il catalogo delle feste" },
+        { "mesi": [1, 2], "testo": "a gennaio si fanno i ritratti e si aggiornano i listini" },
+        { "mesi": [3, 4], "testo": "tra marzo e aprile si fotografano le collezioni primavera per i negozi" },
+        { "mesi": [10], "testo": "a ottobre si consegnano gli album delle nozze d'estate" }
+      ],
+      "dietro": [
+        "la selezione con le foto scartate segnate in rosso",
+        "la luce misurata prima di far entrare il cliente",
+        "il cavalletto spostato di dieci centimetri per tre volte",
+        "le schede di memoria scaricate a mezzanotte",
+        "la prova di stampa guardata sotto la lampada giusta"
+      ],
+      "prodotti": [
+        "il servizio matrimonio",
+        "il ritratto in studio",
+        "le foto di prodotto per il negozio online",
+        "il reportage di un evento",
+        "l'album stampato"
+      ],
+      "prima_dopo": [
+        { "prima": "un ritratto con la luce del soffitto e l'ombra sul viso", "dopo": "lo stesso ritratto con la finestra di lato" },
+        { "prima": "un prodotto fotografato con il colore sbagliato", "dopo": "lo stesso prodotto con il bilanciamento del bianco corretto" },
+        { "prima": "duecento foto consegnate senza selezione", "dopo": "le stesse foto ridotte a quaranta scelte" }
+      ]
+    },
+    {
+      "id": "negozi-abbigliamento",
+      "nome": "Negozio di abbigliamento",
+      "categoria": "generale",
+      "sinonimi": ["negozio di abbigliamento", "boutique", "vestiti", "abiti", "sartoria", "second hand", "vintage", "guardaroba", "taglie", "multimarca"],
+      "parole_chiave": ["vetrina", "taglia", "cambio", "capo", "stagione", "saldi", "reso", "tessuto", "magazzino"],
+      "problemi": [
+        "il capo in vetrina esiste solo nella taglia del manichino",
+        "il cambio entro trenta giorni non è scritto da nessuna parte",
+        "la cliente compra online la stessa taglia e non le va bene",
+        "a fine stagione il magazzino è pieno e i saldi non bastano",
+        "la cliente entra, guarda i prezzi e se ne va senza chiedere"
+      ],
+      "dubbi": [
+        "«Se costa poco, la qualità è bassa per forza»",
+        "«La taglia scritta è la stessa in tutti i negozi»",
+        "«I saldi di gennaio sono i resti dell'estate»",
+        "«Vestirsi bene vuol dire spendere tanto»",
+        "«La vetrina non conta, conta il prezzo»"
+      ],
+      "momenti": [
+        { "mesi": [9], "testo": "a settembre entra l'assortimento nuovo e si rifà la vetrina" },
+        { "mesi": [11, 12], "testo": "tra novembre e dicembre si vende per i regali e si preparano i cambi" },
+        { "mesi": [1, 2], "testo": "a gennaio partono i saldi e arrivano i resi dei regali" },
+        { "mesi": [3, 4], "testo": "tra marzo e aprile si cambia stagione e si svuota il magazzino" },
+        { "mesi": [5, 6], "testo": "tra maggio e giugno arrivano le richieste per cerimonie e matrimoni" }
+      ],
+      "dietro": [
+        "le etichette dei prezzi attaccate a mano una per una",
+        "la tabella delle taglie confrontata con il metro",
+        "il reso ricontrollato e ripiegato in magazzino",
+        "i cartoni aperti in retrobottega alle sette di mattina",
+        "la vetrina allestita con la scala e il nastro adesivo"
+      ],
+      "prodotti": [
+        "il capo della nuova stagione",
+        "il completo per una cerimonia",
+        "il cambio di stagione in saldo",
+        "la consulenza di stile in negozio",
+        "la carta regalo"
+      ],
+      "prima_dopo": [
+        { "prima": "una vetrina con diciotto capi appesi", "dopo": "la stessa vetrina con tre capi e un cartello chiaro" },
+        { "prima": "un cambio rifiutato perché la regola non era scritta", "dopo": "lo stesso cambio accettato con la regola in vista alla cassa" },
+        { "prima": "una cliente che esce senza provare", "dopo": "la stessa cliente con tre taglie portate in camerino" }
+      ]
+    },
+    {
+      "id": "moda",
+      "nome": "Moda e stilismo",
+      "categoria": "generale",
+      "sinonimi": ["moda", "stilista", "brand di moda", "collezione", "sfilata", "accessori", "fashion", "atelier", "lookbook", "fashion week", "styling", "creator di moda"],
+      "parole_chiave": ["collezione", "tessuto", "sfilata", "lookbook", "campionario", "cartamodello", "passerella", "styling"],
+      "problemi": [
+        "la collezione arriva in produzione e la taglia 46 non è prevista",
+        "il tessuto scelto in fiera arriva con un colore diverso",
+        "la sfilata assorbe mesi e dopo nessuno compra",
+        "il campionario costa e la produzione minima è troppo alta",
+        "la cliente vede il capo in passerella e non lo trova in vendita"
+      ],
+      "dubbi": [
+        "«La moda è solo per chi è magro»",
+        "«Serve una collezione nuova ogni stagione»",
+        "«Se non sfili, non esisti»",
+        "«Lusso e sostenibilità non stanno insieme»",
+        "«Il capo su misura costa sempre di più»"
+      ],
+      "momenti": [
+        { "mesi": [2, 3], "testo": "tra febbraio e marzo si presentano le collezioni per l'autunno e l'inverno" },
+        { "mesi": [9, 10], "testo": "a settembre e ottobre si presentano le collezioni per la primavera" },
+        { "mesi": [1, 7], "testo": "a gennaio e a luglio i saldi svuotano il magazzino" },
+        { "mesi": [5, 6], "testo": "tra maggio e giugno arrivano le richieste per cerimonie e matrimoni" },
+        { "mesi": [11], "testo": "a novembre si preparano i regali e le capsule per le feste" }
+      ],
+      "dietro": [
+        "il cartamodello rifatto tre volte sulla stessa spalla",
+        "la prova in piedi per due ore con le spille",
+        "gli scarti di tessuto divisi per colore",
+        "il ferro da stiro a vapore in atelier alle otto di sera",
+        "il quaderno con i campioni di tessuto spillati"
+      ],
+      "prodotti": [
+        "la collezione capsule",
+        "il capo su misura",
+        "l'accessorio in serie limitata",
+        "il lookbook di stagione",
+        "la consulenza di stile"
+      ],
+      "prima_dopo": [
+        { "prima": "un capo provato solo sulla modella di taglia 38", "dopo": "lo stesso capo provato su tre corporature diverse" },
+        { "prima": "un tessuto ordinato dal campione in foto", "dopo": "lo stesso tessuto con il campione vero in mano" },
+        { "prima": "una sfilata con trenta uscite e nessuna scheda per comprare", "dopo": "la stessa sfilata con venti uscite e la scheda ordini in mano" }
+      ]
+    },
+    {
+      "id": "arredamento-casa",
+      "nome": "Arredamento e casa",
+      "categoria": "generale",
+      "sinonimi": ["arredamento", "arredatore", "interior design", "mobili", "casa", "cucina", "divani", "falegname", "architetto d'interni", "ristrutturazione", "showroom"],
+      "parole_chiave": ["planimetria", "preventivo", "misura", "materiale", "divano", "cucina", "cantiere", "consegna", "montaggio"],
+      "problemi": [
+        "il divano misurato male non passa dalla porta",
+        "il preventivo cresce quando si apre il muro",
+        "i tempi di consegna del produttore raddoppiano",
+        "il colore scelto in negozio a casa sembra un altro",
+        "la cucina arriva senza una parte e il cantiere si ferma"
+      ],
+      "dubbi": [
+        "«Il progetto costa e poi i mobili li compro altrove»",
+        "«Le misure bastano, il resto si vede a occhio»",
+        "«Il fai da te costa sempre meno»",
+        "«Il legno massello è meglio del compensato»",
+        "«Un divano buono dura per sempre»"
+      ],
+      "momenti": [
+        { "mesi": [9, 10], "testo": "a settembre ripartono i cantieri dopo l'estate" },
+        { "mesi": [4], "testo": "ad aprile si vedono le novità del settore e si scelgono i materiali" },
+        { "mesi": [5, 6], "testo": "tra maggio e giugno arrivano le liste nozze e le case nuove" },
+        { "mesi": [11, 12], "testo": "a dicembre si consegna prima delle feste e i tempi si stringono" },
+        { "mesi": [1, 2], "testo": "a gennaio si chiudono i preventivi fermi da mesi" }
+      ],
+      "dietro": [
+        "la planimetria con le misure scritte a matita",
+        "il campione di tessuto portato a casa del cliente",
+        "il mobile smontato in cortile per farlo passare",
+        "gli scarti di truciolare sul banco",
+        "il furgone caricato alle sei di mattina"
+      ],
+      "prodotti": [
+        "il progetto su misura",
+        "la cucina completa",
+        "il divano su ordinazione",
+        "il montaggio a domicilio",
+        "il sopralluogo con le misure"
+      ],
+      "prima_dopo": [
+        { "prima": "un divano comprato senza misurare la porta", "dopo": "lo stesso divano scelto dopo aver misurato vano e ascensore" },
+        { "prima": "un preventivo a voce con una cifra sola", "dopo": "lo stesso preventivo diviso in voci e tempi" },
+        { "prima": "un colore scelto sotto la luce del negozio", "dopo": "lo stesso colore verificato con il campione a casa" }
+      ]
+    },
+    {
+      "id": "agenzia-immobiliare",
+      "nome": "Agenzia immobiliare",
+      "categoria": "generale",
+      "sinonimi": ["agenzia immobiliare", "immobiliare", "agente immobiliare", "casa in vendita", "affitto", "mutuo", "compravendita", "valutazione", "appartamento"],
+      "parole_chiave": ["planimetria", "classe energetica", "mutuo", "caparra", "rogito", "visura", "condominio", "valutazione"],
+      "problemi": [
+        "le foto dell'annuncio mostrano una casa che dal vivo è diversa",
+        "il prezzo chiesto dal proprietario non regge il mercato del quartiere",
+        "il mutuo si blocca perché manca un documento",
+        "le visite si prenotano e metà delle persone non si presenta",
+        "il proprietario vuole vendere in un mese e la casa è vuota da due anni"
+      ],
+      "dubbi": [
+        "«L'agenzia serve solo a mettere l'annuncio»",
+        "«Se la casa non si vende, è colpa dell'agenzia»",
+        "«Con le foto fatte col telefono si vende lo stesso»",
+        "«Il prezzo si abbassa solo se non arrivano offerte»",
+        "«L'affitto rende sempre più della vendita»"
+      ],
+      "momenti": [
+        { "mesi": [3, 4], "testo": "tra marzo e aprile ripartono le ricerche dopo l'inverno" },
+        { "mesi": [5, 6], "testo": "tra maggio e giugno si firmano i compromessi per il trasloco d'estate" },
+        { "mesi": [9, 10], "testo": "a settembre tornano le famiglie che cercano casa vicino alla scuola" },
+        { "mesi": [12], "testo": "a dicembre si chiudono i rogiti prima della pausa" },
+        { "mesi": [1], "testo": "a gennaio arrivano le richieste di valutazione per l'anno nuovo" }
+      ],
+      "dietro": [
+        "le chiavi appese in ordine di indirizzo",
+        "il modulo con i documenti mancanti segnati in rosso",
+        "le stanze misurate con la fettuccia e il metro",
+        "il sopralluogo fatto con la torcia nelle cantine",
+        "la telefonata al notaio per la data del rogito"
+      ],
+      "prodotti": [
+        "la valutazione dell'immobile",
+        "la vendita assistita",
+        "la locazione",
+        "il servizio fotografico dell'appartamento",
+        "la consulenza sul mutuo"
+      ],
+      "prima_dopo": [
+        { "prima": "un annuncio con sei foto scattate di sera", "dopo": "lo stesso annuncio rifatto con la luce del mattino" },
+        { "prima": "un prezzo fissato dal proprietario senza confronti", "dopo": "lo stesso prezzo corretto con tre vendite simili del quartiere" },
+        { "prima": "una visita in cui il cliente non sa cosa è incluso", "dopo": "la stessa visita con spese e tempi scritti su un foglio" }
+      ]
+    },
+    {
+      "id": "consulenza-libera-professione",
+      "nome": "Consulenza e libera professione",
+      "categoria": "generale",
+      "sinonimi": ["consulente", "consulenza", "commercialista", "avvocato", "notaio", "coach", "libero professionista", "studio", "architetto", "ingegnere", "agente"],
+      "parole_chiave": ["preventivo", "contratto", "parcella", "scadenza", "cliente", "studio", "fattura", "adempimento"],
+      "problemi": [
+        "il cliente chiede un parere gratuito al telefono e poi non richiama",
+        "la parcella arriva dopo mesi e il cliente si spaventa",
+        "le scadenze si accumulano e il lavoro si fa di notte",
+        "il cliente non porta i documenti e la pratica si ferma",
+        "due clienti chiedono la stessa cosa e ognuno vuole una risposta diversa"
+      ],
+      "dubbi": [
+        "«Il consulente si paga solo se risolve»",
+        "«Posso fare tutto da solo con un tutorial»",
+        "«La consulenza è una spesa inutile»",
+        "«Un consulente vale l'altro»",
+        "«Una consulenza si risolve in una telefonata»"
+      ],
+      "momenti": [
+        { "mesi": [1], "testo": "a gennaio arrivano le richieste su fatture e adempimenti" },
+        { "mesi": [4, 5], "testo": "tra aprile e maggio si preparano le dichiarazioni e le pratiche si accavallano" },
+        { "mesi": [6], "testo": "a giugno le scadenze si sovrappongono e le mail arrivano tutte uguali" },
+        { "mesi": [9], "testo": "a settembre ripartono i progetti fermi da agosto" },
+        { "mesi": [12], "testo": "a dicembre il cliente vuole chiudere l'anno e chiede tutto in una settimana" }
+      ],
+      "dietro": [
+        "la scrivania con le pratiche divise in tre pile",
+        "la mail di sollecito per i documenti che mancano",
+        "il timer da venticinque minuti sul tavolo",
+        "il preventivo scritto prima di aprire la pratica",
+        "il faldone con le postille a matita del cliente"
+      ],
+      "prodotti": [
+        "la consulenza di primo incontro",
+        "il pacchetto mensile",
+        "la consulenza una tantum",
+        "l'assistenza su una pratica",
+        "la formazione per le aziende"
+      ],
+      "prima_dopo": [
+        { "prima": "un parere dato al telefono senza vedere i documenti", "dopo": "lo stesso parere dato dopo aver letto due carte" },
+        { "prima": "una parcella mandata a lavoro finito", "dopo": "la stessa parcella concordata prima di iniziare" },
+        { "prima": "una pratica ferma da tre settimane per un documento", "dopo": "la stessa pratica con la lista dei documenti alla prima mail" }
+      ]
+    },
+    {
+      "id": "artigianato",
+      "nome": "Artigianato",
+      "categoria": "generale",
+      "sinonimi": ["artigiano", "artigianato", "falegname", "ceramista", "sarto", "laboratorio", "fatto a mano", "restauro", "legno", "ceramica", "tessitura"],
+      "parole_chiave": ["laboratorio", "tornio", "legno", "smalto", "cucitura", "restauro", "pezzo unico", "materia prima"],
+      "problemi": [
+        "il pezzo fatto a mano ha un piccolo difetto e il cliente lo considera un errore",
+        "la lavorazione richiede tre settimane e il cliente ne vuole una",
+        "il prezzo non regge il confronto con il prodotto industriale",
+        "il laboratorio d'inverno è freddo e l'umidità rallenta l'asciugatura",
+        "il cliente chiede una copia esatta e il pezzo è unico"
+      ],
+      "dubbi": [
+        "«Fatto a mano vuol dire fatto male»",
+        "«Se è un pezzo unico, non si può riparare»",
+        "«L'artigiano è caro perché è lento»",
+        "«Il legno massello non si muove mai»",
+        "«La ceramica si può sempre mettere in lavastoviglie»"
+      ],
+      "momenti": [
+        { "mesi": [12], "testo": "a dicembre i regali fatti a mano si ordinano a novembre" },
+        { "mesi": [5, 6], "testo": "tra maggio e giugno arrivano matrimoni, bomboniere e regali" },
+        { "mesi": [9], "testo": "a settembre si preparano i mercatini e le fiere d'autunno" },
+        { "mesi": [10, 11], "testo": "tra ottobre e novembre le fiere riempiono le settimane" },
+        { "mesi": [3, 4], "testo": "tra marzo e aprile si lavora per Pasqua e per le prime comunioni" }
+      ],
+      "dietro": [
+        "il tornio che gira con le mani bagnate",
+        "i pezzi in forno con la temperatura segnata",
+        "la carta abrasiva usata in tre grani diversi",
+        "il banco coperto di segatura a fine giornata",
+        "il quaderno con i disegni preparatori a matita"
+      ],
+      "prodotti": [
+        "il pezzo unico su ordinazione",
+        "il piccolo oggetto da regalo",
+        "il corso in laboratorio",
+        "la riparazione di un pezzo rotto",
+        "la serie limitata"
+      ],
+      "prima_dopo": [
+        { "prima": "una ciotola con il bordo storto", "dopo": "la stessa ciotola rifatta con il tornio centrato" },
+        { "prima": "un mobile riparato con il legno sbagliato", "dopo": "lo stesso mobile con il legno della stessa essenza" },
+        { "prima": "un ordine preso senza chiedere il colore", "dopo": "lo stesso ordine con il campione di smalto approvato" }
+      ]
+    },
+    {
+      "id": "turismo-bnb",
+      "nome": "Turismo e B&B",
+      "categoria": "generale",
+      "sinonimi": ["b&b", "bed and breakfast", "affittacamere", "casa vacanze", "alloggio", "turismo", "guest house", "agriturismo", "ospitalità", "camere", "hotel"],
+      "parole_chiave": ["check-in", "camera", "colazione", "chiavi", "recensione", "pulizia", "ospite", "lenzuola"],
+      "problemi": [
+        "l'ospite arriva alle 23 e il check-in era fino alle 20",
+        "le recensioni parlano della strada rumorosa sotto la finestra",
+        "la colazione finisce alle 9.30 e metà degli ospiti dorme",
+        "la camera è libera alle 11 e la pulizia non è finita",
+        "l'ospite prenota per due e arriva in tre"
+      ],
+      "dubbi": [
+        "«Il B&B è un albergo più economico»",
+        "«Con il portale di prenotazione si riempie sempre»",
+        "«La colazione non conta, l'ospite esce subito»",
+        "«Le foto contano più della posizione»",
+        "«Un ospite che si lamenta va solo accontentato»"
+      ],
+      "momenti": [
+        { "mesi": [6, 7, 8], "testo": "da giugno ad agosto è alta stagione e le camere si vendono da marzo" },
+        { "mesi": [9, 10], "testo": "tra settembre e ottobre arrivano i viaggiatori delle città d'arte" },
+        { "mesi": [12], "testo": "a dicembre i ponti delle feste riempiono i fine settimana" },
+        { "mesi": [4], "testo": "ad aprile Pasqua porta tre notti di fila e le richieste si accavallano" },
+        { "mesi": [1, 2], "testo": "a gennaio e febbraio si preparano le prenotazioni per la primavera" }
+      ],
+      "dietro": [
+        "le chiavi con il cartellino scritto a mano",
+        "la torta della colazione in forno alle sei",
+        "la lista della camera ricontrollata voce per voce",
+        "le lenzuola stirate una per una",
+        "il quaderno con i nomi degli ospiti e le loro richieste"
+      ],
+      "prodotti": [
+        "la camera doppia",
+        "la colazione fatta in casa",
+        "il pacchetto due notti",
+        "la visita guidata del territorio",
+        "il late check-out"
+      ],
+      "prima_dopo": [
+        { "prima": "una camera fotografata con la luce spenta", "dopo": "la stessa camera rifatta con la finestra aperta" },
+        { "prima": "un check-in arrivato all'improvviso alle 23", "dopo": "lo stesso check-in con il codice di accesso mandato prima" },
+        { "prima": "una colazione con tutto e niente di buono", "dopo": "la stessa colazione con tre cose fatte in casa" }
+      ]
+    },
+    {
+      "id": "negozio-online",
+      "nome": "Negozio online",
+      "categoria": "generale",
+      "sinonimi": ["e-commerce", "negozio online", "shop online", "spedizione", "carrello", "vendite online", "marketplace", "store online", "dropshipping"],
+      "parole_chiave": ["carrello", "spedizione", "reso", "corriere", "magazzino", "scheda prodotto", "tracciamento", "imballaggio"],
+      "problemi": [
+        "il cliente compra senza leggere la scheda e poi chiede il reso",
+        "il pacco arriva ammaccato e il danno si vede solo aprendo la scatola",
+        "le giacenze segnate non corrispondono a quelle vere",
+        "le taglie sulla scheda confondono e metà dei resi è per la taglia sbagliata",
+        "il cliente scrive in direct alle 22 e vuole una risposta subito"
+      ],
+      "dubbi": [
+        "«Se compro online posso restituire tutto quando voglio»",
+        "«Un negozio online non ha bisogno di magazzino»",
+        "«La spedizione in 24 ore è la norma»",
+        "«Basta un sito bello per vendere»",
+        "«Il corriere risponde dei danni, quindi non serve imballare bene»"
+      ],
+      "momenti": [
+        { "mesi": [11], "testo": "a novembre le promozioni riempiono il carrello e il magazzino si svuota" },
+        { "mesi": [12], "testo": "a dicembre si vende per i regali e il corriere ha tempi più lunghi" },
+        { "mesi": [1], "testo": "a gennaio arrivano i resi e si rifà la scheda prodotto" },
+        { "mesi": [2], "testo": "a febbraio si prepara la confezione per San Valentino" },
+        { "mesi": [9], "testo": "a settembre ripartono gli ordini dopo la pausa estiva" }
+      ],
+      "dietro": [
+        "la scrivania con gli ordini stampati in fila",
+        "il banco d'imballaggio con il nastro e la bilancia",
+        "il pacco pesato e misurato prima di chiudere",
+        "il reso aperto e ricontrollato pezzo per pezzo",
+        "la lista delle giacenze aggiornata a mano"
+      ],
+      "prodotti": [
+        "il prodotto più venduto",
+        "la confezione regalo",
+        "la spedizione espressa",
+        "il kit completo",
+        "la carta regalo digitale"
+      ],
+      "prima_dopo": [
+        { "prima": "una scheda con due righe di descrizione", "dopo": "la stessa scheda con misure, materiale e tempi di consegna" },
+        { "prima": "un pacco imballato con un giro di nastro", "dopo": "lo stesso pacco con la protezione interna e l'etichetta fragile" },
+        { "prima": "un reso rifiutato senza spiegazione", "dopo": "lo stesso reso accolto con la procedura scritta nella mail" }
+      ]
+    },
+    {
+      "id": "bar",
+      "nome": "Bar e caffetteria",
+      "categoria": "alcolici",
+      "note_categoria": "Solo contenuti per maggiorenni. Niente inviti a bere molto, a bere in fretta o a guidare dopo aver bevuto. Il racconto punta su atmosfera, tecnica, musica, ospiti e dietro le quinte.",
+      "sinonimi": ["bar", "caffetteria", "caffè", "aperitivo", "cocktail bar", "pub", "birreria", "enoteca", "locale"],
+      "parole_chiave": ["espresso", "macchina del caffè", "ghiaccio", "spillatura", "bancone", "aperitivo", "mise en place"],
+      "problemi": [
+        "alle 18.30 il bancone è pieno e chi vuole sedersi resta in piedi",
+        "l'aperitivo finisce alle 19 e il personale non riesce a servire tutti insieme",
+        "il bicchiere esce senza ghiaccio e la bibita si scalda in due minuti",
+        "la birra alla spina esce con troppa schiuma e il cliente la rimanda",
+        "il cliente chiede un drink fuori carta e aspetta dieci minuti"
+      ],
+      "dubbi": [
+        "«Il ghiaccio grosso scioglie prima»",
+        "«Il drink analcolico è una rinuncia»",
+        "«La birra alla spina è sempre meglio di quella in bottiglia»",
+        "«Il bancone serve solo a pagare»",
+        "«Un caffè buono si riconosce dalla crema»"
+      ],
+      "momenti": [
+        { "mesi": [12], "testo": "a dicembre i brindisi aziendali riempiono le serate e i tavoli si prenotano a novembre" },
+        { "mesi": [6, 7, 8], "testo": "d'estate il dehors resta pieno fino a tardi e il ghiaccio va portato dentro due volte" },
+        { "mesi": [9], "testo": "a settembre ripartono gli aperitivi dopo il lavoro" },
+        { "mesi": [1, 2], "testo": "a gennaio e febbraio le serate sono più tranquille e si lavora sulla carta" },
+        { "mesi": [5], "testo": "a maggio iniziano le serate all'aperto e le feste di laurea" }
+      ],
+      "dietro": [
+        "lo shaker asciugato e rimesso in fila",
+        "il ghiaccio portato dentro prima dell'apertura",
+        "la spillatura provata a inizio turno",
+        "la lista delle prenotazioni per i tavoli",
+        "il bancone lucidato alle dieci di mattina"
+      ],
+      "prodotti": [
+        "l'aperitivo con il tagliere",
+        "il caffè della colazione",
+        "la bibita analcolica fatta in casa",
+        "la serata con musica dal vivo",
+        "la birra alla spina selezionata"
+      ],
+      "prima_dopo": [
+        { "prima": "un aperitivo servito con il bicchiere caldo", "dopo": "lo stesso aperitivo con il bicchiere freddo e il ghiaccio giusto" },
+        { "prima": "una spillatura con tre dita di schiuma", "dopo": "la stessa spillatura con la schiuma da un dito" },
+        { "prima": "un tavolo prenotato per sei e arrivato in dieci", "dopo": "lo stesso tavolo con la prenotazione confermata il giorno prima" }
+      ]
+    },
+    {
+      "id": "barman",
+      "nome": "Barman e mixology",
+      "categoria": "alcolici",
+      "note_categoria": "Solo contenuti per maggiorenni. Niente inviti a bere molto o a guidare. Il racconto punta su tecnica, dosi, attrezzatura, musica, ospiti e dietro le quinte; i drink analcolici vanno trattati con la stessa cura.",
+      "sinonimi": ["barman", "bartender", "mixology", "cocktail", "drink", "shaker", "cocktail bar", "corso di cocktail", "barman per eventi"],
+      "parole_chiave": ["shaker", "jigger", "ghiaccio", "bitter", "guarnizione", "sciroppo", "dosaggio", "bilanciamento"],
+      "problemi": [
+        "il cliente chiede un drink visto su un social e nessuno sa dosarlo",
+        "il drink arriva diverso perché il ghiaccio si è sciolto prima di servire",
+        "al corso il partecipante vuole fare subito il drink e non impara le dosi",
+        "il servizio per un evento chiede cento drink in un'ora con due mani",
+        "l'attrezzatura da portare all'evento pesa più del previsto"
+      ],
+      "dubbi": [
+        "«Il drink buono dipende dalla bottiglia più costosa»",
+        "«Basta seguire la ricetta, il resto è fortuna»",
+        "«Il ghiaccio è solo un dettaglio»",
+        "«Il drink analcolico è un succo di frutta»",
+        "«Shaker o mixer non fa differenza»"
+      ],
+      "momenti": [
+        { "mesi": [12], "testo": "a dicembre gli eventi aziendali chiedono un drink della casa e le date si esauriscono" },
+        { "mesi": [6, 7], "testo": "d'estate il servizio si sposta all'aperto e il ghiaccio non basta mai" },
+        { "mesi": [9], "testo": "a settembre ripartono i corsi per privati" },
+        { "mesi": [5, 6], "testo": "tra maggio e giugno arrivano matrimoni e feste private" },
+        { "mesi": [1], "testo": "a gennaio si prova la carta nuova con pochi ospiti" }
+      ],
+      "dietro": [
+        "il jigger usato per ogni dose e la ricetta scritta sul blocchetto",
+        "il ghiaccio temperato prima del servizio",
+        "la prova del drink fatta e rifatta tre volte",
+        "le bucce tagliate con il pelapatate a inizio turno",
+        "la valigetta dell'attrezzatura aperta prima dell'evento"
+      ],
+      "prodotti": [
+        "la carta dei cocktail",
+        "il corso base per principianti",
+        "il servizio bar per matrimoni",
+        "il drink analcolico della casa",
+        "la serata a tema"
+      ],
+      "prima_dopo": [
+        { "prima": "un drink dosato a occhio", "dopo": "lo stesso drink dosato con il jigger" },
+        { "prima": "un ghiaccio grande che annacqua in cinque minuti", "dopo": "lo stesso drink con il ghiaccio temperato e il bicchiere freddo" },
+        { "prima": "un corso in cui ognuno fa subito un drink", "dopo": "lo stesso corso con la prova di tre sciroppi prima del drink" }
+      ]
+    },
+    {
+      "id": "discoteca",
+      "nome": "Discoteca e club",
+      "categoria": "alcolici",
+      "note_categoria": "Solo contenuti per maggiorenni e nessun invito a bere molto o a guidare. Il racconto punta su musica, allestimento, ospiti, staff e dietro le quinte della serata.",
+      "sinonimi": ["discoteca", "club", "serata", "dj", "evento", "prevendita", "tavoli", "ingresso", "musica", "festa"],
+      "parole_chiave": ["consolle", "impianto", "cachet", "prevendita", "buttafuori", "guardaroba", "luci", "cassa"],
+      "problemi": [
+        "la serata si annuncia e la prevendita resta ferma fino al giorno prima",
+        "il dj arriva tardi e il suono non è provato",
+        "i tavoli prenotati restano vuoti e chi è in coda non entra",
+        "la cassa va a rilento e la fila arriva fuori dalla porta",
+        "a fine serata la sala va pulita in tre ore con una squadra ridotta"
+      ],
+      "dubbi": [
+        "«Più gente entra, meglio è la serata»",
+        "«Il suono si sistema da solo quando la sala è piena»",
+        "«Chi prenota un tavolo non guarda il servizio»",
+        "«La musica basta, al resto pensa il pubblico»",
+        "«La serata si improvvisa la settimana stessa»"
+      ],
+      "momenti": [
+        { "mesi": [11, 12], "testo": "tra novembre e dicembre le serate aziendali riempiono i venerdì" },
+        { "mesi": [6, 7, 8], "testo": "d'estate le serate all'aperto dipendono dal meteo fino al pomeriggio" },
+        { "mesi": [9, 10], "testo": "a settembre e ottobre riparte la stagione e si lanciano i nuovi format" },
+        { "mesi": [1], "testo": "a gennaio il pubblico esce meno e si lavora sulla programmazione" },
+        { "mesi": [2], "testo": "a febbraio il carnevale porta una serata forte e una settimana di recupero" }
+      ],
+      "dietro": [
+        "la consolle montata e provata quattro ore prima",
+        "il foglio con la scaletta delle luci e i tempi segnati",
+        "i tavoli segnati sulla pianta della sala",
+        "la cassa aperta con i rotoli nuovi",
+        "le bottiglie contate a fine serata"
+      ],
+      "prodotti": [
+        "la serata a tema",
+        "la prevendita online",
+        "il tavolo per gruppi",
+        "l'evento privato",
+        "la serata con ospite"
+      ],
+      "prima_dopo": [
+        { "prima": "un annuncio pubblicato con il poster del mese prima", "dopo": "lo stesso annuncio con la data scritta grande e il nome del dj" },
+        { "prima": "un ingresso con una sola cassa e la fila fuori", "dopo": "lo stesso ingresso con due casse e la prevendita separata" },
+        { "prima": "una scaletta improvvisata", "dopo": "la stessa serata con i tempi delle luci scritti" }
+      ]
+    },
+    {
+      "id": "brand-di-lusso",
+      "nome": "Brand di lusso",
+      "categoria": "lusso",
+      "note_categoria": "Tono elegante e misurato. Niente offerte, sconti, promozioni o urgenza. Raccontare artigianalità, materiali, storia, persone e processo con dietro le quinte veri. Stile predefinito «Curato», ma si propone anche una versione «Spontaneo».",
+      "sinonimi": ["lusso", "luxury", "gioielleria", "gioielli", "orologi", "pelletteria", "alta moda", "profumi", "maison", "boutique di lusso", "oreficeria"],
+      "parole_chiave": ["materiale", "oro", "pelle", "artigianalità", "atelier", "certificato", "finitura", "fodera", "cinturino"],
+      "problemi": [
+        "il prezzo è alto e il cliente vuole capire cosa sta comprando",
+        "un gioiello torna indietro perché la misura non era quella giusta",
+        "la pelle si segna al primo viaggio e il cliente si lamenta",
+        "la richiesta di un pezzo su misura arriva con tempi che nessuno accetta",
+        "il cliente arriva in boutique informato solo da una foto vista online"
+      ],
+      "dubbi": [
+        "«Costa tanto solo per il marchio»",
+        "«L'oro vero non si graffia»",
+        "«Un articolo di lusso non si ripara, si sostituisce»",
+        "«Il profumo buono si sente dal primo secondo»",
+        "«La qualità si vede solo dal prezzo»"
+      ],
+      "momenti": [
+        { "mesi": [12], "testo": "a dicembre i regali si scelgono a novembre e le incisioni richiedono giorni" },
+        { "mesi": [2], "testo": "a febbraio San Valentino porta richieste di pezzi piccoli" },
+        { "mesi": [5, 6], "testo": "tra maggio e giugno arrivano i regali di nozze e le fedi" },
+        { "mesi": [9], "testo": "a settembre si presenta la nuova collezione in boutique" },
+        { "mesi": [11], "testo": "a novembre si preparano gli ordini per le feste senza mai scontare" }
+      ],
+      "dietro": [
+        "la lente usata per controllare ogni maglia d'oro",
+        "il cinturino cucito a mano con il filo cerato",
+        "il certificato scritto e firmato prima della consegna",
+        "la fodera in feltro tagliata su misura per il pezzo",
+        "la scatola allestita con il nastro"
+      ],
+      "prodotti": [
+        "il gioiello della collezione",
+        "il pezzo su misura",
+        "l'orologio con certificato",
+        "la borsa in pelle",
+        "il profumo"
+      ],
+      "prima_dopo": [
+        { "prima": "una foto del gioiello scattata con il flash", "dopo": "lo stesso gioiello con la luce laterale e lo sfondo neutro" },
+        { "prima": "una misura presa a occhio", "dopo": "la stessa misura presa con l'anello campione" },
+        { "prima": "una borsa consegnata senza custodia", "dopo": "la stessa borsa con la fodera e la scheda di manutenzione" }
+      ]
+    },
+    {
+      "id": "alta-cucina",
+      "nome": "Ristorante di alta cucina",
+      "categoria": "lusso",
+      "note_categoria": "Tono elegante e misurato. Niente offerte, sconti o menu a prezzo ridotto. Il racconto punta su materia prima, tecnica, brigata, sala e processo.",
+      "sinonimi": ["alta cucina", "ristorante stellato", "gourmet", "degustazione", "fine dining", "menu degustazione", "brigata", "chef stellato"],
+      "parole_chiave": ["menu degustazione", "abbinamento", "sala", "materia prima", "brigata", "servizio", "cantina", "pass"],
+      "problemi": [
+        "il menu degustazione spaventa chi non sa quanto dura la cena",
+        "l'abbinamento vino chiesto all'ultimo non è disponibile",
+        "l'allergia dichiarata alla prenotazione non arriva in cucina",
+        "un piatto esce diverso dal progetto perché la materia prima non è arrivata",
+        "il tavolo da due prenota alle 20 e la cena finisce a mezzanotte"
+      ],
+      "dubbi": [
+        "«Un piatto gourmet è poco e costa troppo»",
+        "«L'alta cucina è solo decorazione»",
+        "«Il menu degustazione è uguale per tutti, quindi non conta chiedere»",
+        "«Il vino giusto è sempre quello più caro»",
+        "«Con la materia prima giusta il piatto riesce da solo»"
+      ],
+      "momenti": [
+        { "mesi": [12], "testo": "a dicembre le cene delle feste si prenotano a ottobre" },
+        { "mesi": [2], "testo": "a febbraio arriva la cena di San Valentino con il menu fisso" },
+        { "mesi": [4, 5], "testo": "tra aprile e maggio la stagione cambia e il menu si riscrive" },
+        { "mesi": [8], "testo": "ad agosto la città si svuota e arrivano i visitatori" },
+        { "mesi": [10, 11], "testo": "tra ottobre e novembre arrivano tartufi e funghi e il menu si allunga" }
+      ],
+      "dietro": [
+        "il pass con i piatti allineati e i tempi scritti",
+        "la prova del piatto fatta e rifatta prima del servizio",
+        "la cassetta di materia prima scartata perché non era al livello",
+        "il quaderno con le allergie segnalate dalla sala",
+        "la riunione di brigata dieci minuti prima dell'apertura"
+      ],
+      "prodotti": [
+        "il menu degustazione",
+        "l'abbinamento vino",
+        "la cena di San Valentino",
+        "il pranzo lungo della domenica",
+        "l'evento privato in sala"
+      ],
+      "prima_dopo": [
+        { "prima": "un piatto decorato con cinque elementi", "dopo": "lo stesso piatto ridotto a tre elementi" },
+        { "prima": "un menu con dodici portate", "dopo": "lo stesso menu con sette portate e i tempi giusti" },
+        { "prima": "un abbinamento scelto a fine cena", "dopo": "lo stesso abbinamento deciso con il piatto in mano" }
+      ]
+    },
+    {
+      "id": "fisioterapia",
+      "nome": "Fisioterapia",
+      "categoria": "sanitario",
+      "note_categoria": "Art. 1 comma 525 legge 145/2018 e codice deontologico. Contenuti informativi, niente promesse di guarigione, niente sconti, niente prima e dopo, niente testimonianze o pazienti riconoscibili, niente diagnosi a distanza.",
+      "sinonimi": ["fisioterapia", "fisioterapista", "riabilitazione", "mal di schiena", "postura", "recupero", "manipolazione", "rieducazione", "esercizio terapeutico"],
+      "parole_chiave": ["valutazione", "esercizio terapeutico", "postura", "ginocchio", "spalla", "recupero", "seduta", "programma"],
+      "problemi": [
+        "il mal di schiena torna appena si smette di fare gli esercizi a casa",
+        "il paziente arriva dopo mesi di dolore e cerca una soluzione immediata",
+        "la spalla operata si irrigidisce se la riabilitazione parte tardi",
+        "il paziente non sa quante sedute servono e non lo chiede",
+        "chi lavora seduto otto ore arriva con il collo bloccato"
+      ],
+      "dubbi": [
+        "«Con un massaggio si risolve tutto»",
+        "«Se fa male, allora funziona»",
+        "«Gli esercizi a casa non servono, conta solo la seduta»",
+        "«La fisioterapia serve solo dopo un intervento»",
+        "«Il mal di schiena passa da solo, basta aspettare»"
+      ],
+      "momenti": [
+        { "mesi": [9], "testo": "a settembre la giornata mondiale della fisioterapia porta domande sulla riabilitazione" },
+        { "mesi": [1], "testo": "a gennaio tornano le richieste di chi ha passato le feste seduto" },
+        { "mesi": [5, 6], "testo": "tra maggio e giugno ripartono gli sport e gli infortuni da rientro" },
+        { "mesi": [10], "testo": "a ottobre la giornata dell'osteoporosi riporta l'attenzione sulle ossa" },
+        { "mesi": [11], "testo": "a novembre le giornate della salute richiamano chi rimanda da mesi" }
+      ],
+      "dietro": [
+        "il lettino misurato e regolato prima che entri il paziente",
+        "la scheda di valutazione compilata a mano",
+        "gli esercizi provati dal fisioterapista prima di spiegarli",
+        "il goniometro usato per misurare l'articolazione",
+        "la stanza silenziosa preparata prima dell'appuntamento"
+      ],
+      "prodotti": [
+        "la prima valutazione",
+        "il percorso riabilitativo",
+        "la seduta singola",
+        "gli esercizi spiegati per casa",
+        "il percorso per chi lavora seduto"
+      ],
+      "percorso": [
+        "come funziona una prima visita: si ascolta la storia del disturbo, si provano alcuni movimenti, si scrive un obiettivo condiviso",
+        "come si costruisce un percorso: sedute distanziate, esercizi da fare a casa, una rivalutazione dopo circa quattro settimane",
+        "come si misura il miglioramento: gli stessi test rifatti a distanza di tempo, con i risultati scritti e confrontati"
+      ]
+    },
+    {
+      "id": "dentista",
+      "nome": "Dentista",
+      "categoria": "sanitario",
+      "note_categoria": "Art. 1 comma 525 legge 145/2018. Contenuti informativi, niente promesse, niente sconti o urgenza, niente prima e dopo dei pazienti, nessun paziente riconoscibile.",
+      "sinonimi": ["dentista", "odontoiatra", "studio dentistico", "denti", "igiene dentale", "ortodonzia", "impianti", "carie", "gengive", "apparecchio"],
+      "parole_chiave": ["igiene", "carie", "gengive", "radiografia", "otturazione", "impianto", "ortodonzia", "controllo"],
+      "problemi": [
+        "il paziente arriva solo quando il dente fa male",
+        "l'igiene dentale viene rimandata per anni e le gengive sanguinano",
+        "l'apparecchio si rompe perché la pulizia quotidiana non è mai stata spiegata",
+        "il paziente ha paura del trapano e non lo dice",
+        "il preventivo sembra alto perché non si sa cosa comprende"
+      ],
+      "dubbi": [
+        "«Se non fa male, il dente è sano»",
+        "«L'igiene dentale rovina lo smalto»",
+        "«L'apparecchio si mette solo da bambini»",
+        "«L'otturazione dura per sempre»",
+        "«Il dentifricio sbiancante basta per l'estetica»"
+      ],
+      "momenti": [
+        { "mesi": [3], "testo": "a marzo la giornata mondiale della salute orale porta domande sull'igiene" },
+        { "mesi": [9], "testo": "a settembre rientrano i ragazzi e si parla di ortodonzia" },
+        { "mesi": [1], "testo": "a gennaio si prenotano i controlli rimandati tutto l'anno" },
+        { "mesi": [12], "testo": "a dicembre i controlli si concentrano prima delle feste" },
+        { "mesi": [6, 7], "testo": "tra giugno e luglio si fanno le sedute prima delle vacanze" }
+      ],
+      "dietro": [
+        "lo strumento sterilizzato davanti al paziente",
+        "la radiografia guardata insieme sul monitor",
+        "la sedia abbassata e la luce regolata",
+        "la scheda con i richiami scritti a matita",
+        "il cassetto con i materiali divisi per misura"
+      ],
+      "prodotti": [
+        "la visita di controllo",
+        "l'igiene dentale",
+        "la terapia conservativa",
+        "l'ortodonzia per ragazzi e adulti",
+        "l'implantologia"
+      ],
+      "percorso": [
+        "come funziona un controllo: ispezione della bocca, radiografia solo se serve, spiegazione di quello che si vede e richiamo scritto",
+        "come funziona un'igiene: valutazione delle gengive, seduta di igiene, istruzioni quotidiane da ripetere a casa",
+        "come funziona un percorso ortodontico: impronte, progetto con i tempi, controlli periodici e igiene più frequente"
+      ]
+    },
+    {
+      "id": "studio-medico",
+      "nome": "Studio medico e specialisti",
+      "categoria": "sanitario",
+      "note_categoria": "Art. 1 comma 525 legge 145/2018 e codice deontologico. Solo informazione generale, nessuna diagnosi a distanza, nessun consiglio personalizzato: si invita a rivolgersi a un professionista.",
+      "sinonimi": ["studio medico", "medico", "specialista", "visita specialistica", "ambulatorio", "cardiologo", "dermatologo", "ginecologo", "oculista", "internista"],
+      "parole_chiave": ["visita", "anamnesi", "esame", "prescrizione", "richiamo", "referto", "cartella", "prevenzione"],
+      "problemi": [
+        "il paziente arriva senza gli esami fatti e la visita resta a metà",
+        "il paziente confonde lo specialista con il medico di base e chiede altro",
+        "la visita dura pochi minuti e nessuno ha capito cosa fare dopo",
+        "le liste d'attesa scoraggiano chi ha un disturbo piccolo",
+        "il paziente cerca la diagnosi online prima di entrare"
+      ],
+      "dubbi": [
+        "«Con un esame del sangue si vede tutto»",
+        "«Lo specialista serve solo se lo dice il medico di base»",
+        "«Se un sintomo passa, la visita non serve»",
+        "«Il controllo annuale è una formalità»",
+        "«Gli esami si rifanno solo se si sta male»"
+      ],
+      "momenti": [
+        { "mesi": [4], "testo": "ad aprile la giornata mondiale della salute riporta l'attenzione sulla prevenzione" },
+        { "mesi": [11], "testo": "a novembre la giornata del diabete porta domande sugli esami" },
+        { "mesi": [10], "testo": "a ottobre la giornata della salute mentale apre il tema del benessere" },
+        { "mesi": [9], "testo": "a settembre si riprendono i controlli rimandati d'estate" },
+        { "mesi": [1], "testo": "a gennaio tornano le visite per chi vuole ricominciare" }
+      ],
+      "dietro": [
+        "la cartella aperta con l'anamnesi scritta a mano",
+        "lo sfigmomanometro controllato prima della visita",
+        "la stanza preparata con la sedia per chi accompagna",
+        "i richiami segnati in agenda a sei mesi",
+        "il tempo preso per rileggere gli esami portati dal paziente"
+      ],
+      "prodotti": [
+        "la prima visita specialistica",
+        "la visita di controllo",
+        "il percorso di accertamenti consigliati",
+        "la consulenza prima di un intervento",
+        "il controllo annuale"
+      ],
+      "percorso": [
+        "come funziona una prima visita: storia clinica, esame obiettivo, spiegazione di quello che si è trovato e richiesta degli esami che mancano",
+        "come ci si prepara: quali documenti portare, quali farmaci sospendere se serve, quanto tempo mettere in conto",
+        "come funziona un controllo: confronto con la visita precedente, esami rifatti se servono, obiettivi scritti insieme"
+      ]
+    },
+    {
+      "id": "psicologo",
+      "nome": "Psicologo e psicoterapeuta",
+      "categoria": "sanitario",
+      "note_categoria": "Art. 1 comma 525 legge 145/2018 e codice deontologico. Informazione generale, nessuna promessa di risultato, nessuna testimonianza, nessun caso riconoscibile.",
+      "sinonimi": ["psicologo", "psicoterapeuta", "psicoterapia", "sostegno psicologico", "terapia", "colloquio", "ansia", "consulenza psicologica"],
+      "parole_chiave": ["colloquio", "setting", "percorso", "ansia", "emozioni", "alleanza terapeutica", "seduta", "obiettivi"],
+      "problemi": [
+        "chi chiama non sa se serve uno psicologo o uno psicoterapeuta",
+        "il primo colloquio spaventa perché non si sa cosa si deve dire",
+        "il percorso si interrompe quando arriva un periodo pesante",
+        "il paziente si sente in colpa perché «non ha un motivo vero»",
+        "tra una seduta e l'altra passano settimane e sembra tutto fermo"
+      ],
+      "dubbi": [
+        "«Dallo psicologo si va solo quando si sta male davvero»",
+        "«Bastano tre sedute per risolvere»",
+        "«Lo psicologo dà consigli e dice cosa fare»",
+        "«Il percorso è uguale per tutti»",
+        "«Parlare con un amico è la stessa cosa»"
+      ],
+      "momenti": [
+        { "mesi": [10], "testo": "a ottobre la giornata mondiale della salute mentale porta più richieste di informazioni" },
+        { "mesi": [9], "testo": "a settembre ripartono i percorsi interrotti in estate" },
+        { "mesi": [1], "testo": "a gennaio arrivano le richieste di chi rimanda da tempo" },
+        { "mesi": [5, 6], "testo": "a maggio e giugno si parla di ansia prima degli esami" },
+        { "mesi": [11], "testo": "a novembre il cambio di stagione pesa e le richieste aumentano" }
+      ],
+      "dietro": [
+        "la poltrona orientata e i fazzoletti sul tavolino",
+        "l'agenda con uno spazio tra una seduta e l'altra",
+        "gli appunti senza nomi, con le date",
+        "la supervisione del caso con un collega",
+        "la stanza silenziosa con la porta chiusa"
+      ],
+      "prodotti": [
+        "il primo colloquio",
+        "il percorso di sostegno",
+        "la psicoterapia individuale",
+        "il percorso di coppia",
+        "il colloquio di orientamento"
+      ],
+      "percorso": [
+        "come funziona un primo colloquio: si racconta cosa porta qui, si chiarisce la richiesta e si decide insieme se e come proseguire",
+        "come si costruisce un percorso: sedute a cadenza regolare, obiettivi condivisi e una verifica periodica",
+        "come funziona la riservatezza: cosa resta nella stanza e cosa viene scritto, spiegato prima di iniziare"
+      ]
+    },
+    {
+      "id": "osteopata",
+      "nome": "Osteopata",
+      "categoria": "sanitario",
+      "note_categoria": "Art. 1 comma 525 legge 145/2018. Informazione generale, niente promesse, niente prima e dopo, niente diagnosi a distanza.",
+      "sinonimi": ["osteopata", "osteopatia", "trattamento manuale", "dolori muscolari", "cervicale", "bacino"],
+      "parole_chiave": ["valutazione", "test", "trattamento", "postura", "bacino", "cervicale", "seduta", "abitudini"],
+      "problemi": [
+        "il dolore alla cervicale torna dopo qualche mese",
+        "il paziente arriva con una lastra e chiede di sistemarla",
+        "chi sta seduto tutto il giorno non cambia le abitudini",
+        "il paziente pensa che il trattamento sia solo far scrocchiare",
+        "il dolore al bacino compare in gravidanza e nessuno sa a chi rivolgersi"
+      ],
+      "dubbi": [
+        "«L'osteopata rimette le ossa a posto»",
+        "«Se non sento scrocchi, non ha funzionato»",
+        "«L'osteopatia serve solo per la schiena»",
+        "«Una seduta basta»",
+        "«La lastra spiega tutto»"
+      ],
+      "momenti": [
+        { "mesi": [10], "testo": "a ottobre la giornata dell'osteoporosi porta domande sulle ossa" },
+        { "mesi": [1], "testo": "a gennaio arrivano i dolori dopo le feste e le ore in auto" },
+        { "mesi": [9], "testo": "a settembre riprendono le richieste di chi torna al lavoro" },
+        { "mesi": [5, 6], "testo": "tra maggio e giugno aumentano i dolori da giardinaggio e da sport" },
+        { "mesi": [11], "testo": "a novembre il freddo porta più rigidità e più richieste" }
+      ],
+      "dietro": [
+        "il lettino regolato in altezza prima del trattamento",
+        "i test fatti uno per uno e segnati sulla scheda",
+        "le mani lavate e il gel a portata di mano",
+        "la scheda con le abitudini quotidiane del paziente",
+        "l'esercizio provato insieme prima di uscire"
+      ],
+      "prodotti": [
+        "la prima valutazione",
+        "il trattamento manuale",
+        "il percorso di tre sedute",
+        "la valutazione posturale",
+        "l'esercizio da fare a casa"
+      ],
+      "percorso": [
+        "come funziona una prima valutazione: si ascolta la storia del disturbo, si osservano i movimenti e si prova qualche test",
+        "come si imposta un trattamento: obiettivo scritto insieme, controlli a distanza e indicazioni sulle abitudini quotidiane",
+        "come si verifica l'andamento: gli stessi test rifatti, con la risposta del paziente messa a confronto nel tempo"
+      ]
+    },
+    {
+      "id": "nutrizionista-dietista",
+      "nome": "Nutrizionista e dietista",
+      "categoria": "sanitario",
+      "note_categoria": "Art. 1 comma 525 legge 145/2018. Educazione alimentare generale, nessun piano personalizzato in un post, nessuna promessa di peso o di risultato.",
+      "sinonimi": ["nutrizionista", "dietista", "dieta", "alimentazione", "nutrizione", "piano alimentare", "biologo nutrizionista", "educazione alimentare"],
+      "parole_chiave": ["anamnesi", "misurazioni", "piano alimentare", "spuntini", "cena", "controllo", "educazione alimentare", "porzioni"],
+      "problemi": [
+        "la dieta scaricata da internet non tiene conto della vita vera",
+        "chi salta la colazione arriva affamato a cena",
+        "il peso scende e poi si ferma per settimane",
+        "chi lavora a turni non riesce a seguire orari fissi",
+        "il paziente pensa che la dieta sia solo un elenco di divieti"
+      ],
+      "dubbi": [
+        "«I carboidrati la sera fanno ingrassare»",
+        "«Bastano gli integratori per stare bene»",
+        "«Con una settimana detox si riparte da zero»",
+        "«Il peso è l'unico dato che conta»",
+        "«Saltare i pasti fa dimagrire prima»"
+      ],
+      "momenti": [
+        { "mesi": [10], "testo": "a ottobre la giornata mondiale dell'alimentazione porta domande sulle porzioni" },
+        { "mesi": [11], "testo": "a novembre la giornata del diabete riporta l'attenzione sullo zucchero" },
+        { "mesi": [1], "testo": "a gennaio arrivano le richieste di chi ha esagerato durante le feste" },
+        { "mesi": [5, 6], "testo": "tra maggio e giugno si preparano i piani per l'estate" },
+        { "mesi": [9], "testo": "a settembre si riparte con la routine dopo le vacanze" }
+      ],
+      "dietro": [
+        "la bilancia tarata prima della visita",
+        "il metro da sarto usato per la circonferenza",
+        "la lista della spesa scritta insieme al paziente",
+        "il piatto pesato per mostrare una porzione",
+        "il questionario sulle abitudini compilato a mano"
+      ],
+      "prodotti": [
+        "la prima visita",
+        "il piano alimentare mensile",
+        "il percorso di educazione alimentare",
+        "la visita di controllo",
+        "il piano per chi lavora a turni"
+      ],
+      "percorso": [
+        "come funziona una prima visita: storia e abitudini, misurazioni, obiettivi realistici scritti insieme",
+        "come si costruisce un piano: indicazioni graduali, esempi di pasti veri, nessun alimento vietato in assoluto",
+        "come funzionano i controlli: si guardano abitudini e misure nel tempo, non solo il peso di un giorno"
+      ]
+    },
+    {
+      "id": "farmacia",
+      "nome": "Farmacia",
+      "categoria": "sanitario",
+      "note_categoria": "Art. 1 comma 525 legge 145/2018. Consiglio informativo generale, nessuna diagnosi, nessuna promessa, nessun farmaco consigliato in modo personalizzato in un post.",
+      "sinonimi": ["farmacia", "farmacista", "farmacia comunale", "farmaci", "autoanalisi", "parafarmacia", "galenico"],
+      "parole_chiave": ["ricetta", "farmaco", "interazione", "banco", "autoanalisi", "dermocosmesi", "consiglio", "misurazione"],
+      "problemi": [
+        "il cliente chiede un farmaco al banco senza dire cosa prende già",
+        "due farmaci insieme interagiscono e nessuno lo sa",
+        "la ricetta è scaduta e il cliente torna senza",
+        "chi ha un disturbo piccolo non sa se serve il medico",
+        "il consiglio al banco viene dato di fretta con la coda alla cassa"
+      ],
+      "dubbi": [
+        "«Un antibiotico aiuta anche con l'influenza»",
+        "«Gli integratori non hanno effetti indesiderati»",
+        "«La ricetta si può rifare quando voglio»",
+        "«L'autoanalisi sostituisce il medico»",
+        "«Le creme da farmacia sono tutte uguali»"
+      ],
+      "momenti": [
+        { "mesi": [9], "testo": "a settembre la giornata del farmacista ricorda il valore del consiglio" },
+        { "mesi": [11], "testo": "a novembre la giornata degli antibiotici porta il tema dell'uso corretto" },
+        { "mesi": [1], "testo": "a gennaio aumenta la richiesta di consigli sulle vie respiratorie" },
+        { "mesi": [6], "testo": "a giugno si parla di protezione solare al banco" },
+        { "mesi": [10], "testo": "a ottobre arrivano le domande su vitamina D e difese immunitarie" }
+      ],
+      "dietro": [
+        "il banco con i farmaci divisi per categoria",
+        "il termometro tarato prima dell'apertura",
+        "la scheda con le interazioni da controllare",
+        "i farmaci scaduti tolti dallo scaffale",
+        "la misurazione della pressione fatta senza fretta"
+      ],
+      "prodotti": [
+        "il consiglio al banco",
+        "l'autoanalisi della pressione",
+        "la preparazione galenica",
+        "la dermocosmesi",
+        "il servizio di consegna a domicilio"
+      ],
+      "percorso": [
+        "come funziona un consiglio al banco: si ascolta il disturbo, si controlla cosa si prende già, si spiega cosa fare e quando rivolgersi al medico",
+        "come funziona un'autoanalisi: si misura con calma, si confronta con le misure precedenti e si dice quando serve una visita",
+        "come funziona una preparazione galenica: prescrizione, controllo delle dosi, preparazione e etichetta con le indicazioni"
+      ]
+    },
+    {
+      "id": "veterinario",
+      "nome": "Veterinario",
+      "categoria": "sanitario",
+      "note_categoria": "Art. 1 comma 525 legge 145/2018 e codice deontologico. Informazione generale sulla salute degli animali, nessuna diagnosi a distanza, nessuna promessa di guarigione.",
+      "sinonimi": ["veterinario", "veterinaria", "ambulatorio veterinario", "clinica veterinaria", "animali", "cane", "gatto", "vaccini", "sterilizzazione"],
+      "parole_chiave": ["visita", "vaccino", "microchip", "alimentazione", "denti", "pelo", "urgenza", "cucciolo"],
+      "problemi": [
+        "il cane arriva quando non mangia da tre giorni",
+        "il gatto non esce di casa e nessuno pensa ai richiami",
+        "il proprietario dà cibo umano e arriva un disturbo digestivo",
+        "il cucciolo morde e nessuno ha iniziato l'educazione",
+        "l'urgenza arriva di notte e il proprietario non sa chi chiamare"
+      ],
+      "dubbi": [
+        "«Un cane in appartamento non ha bisogno dei vaccini»",
+        "«Il gatto si cura da solo»",
+        "«Le crocchette bastano per tutta la vita»",
+        "«Il pelo corto non ha bisogno di spazzola»",
+        "«Il veterinario serve solo per le emergenze»"
+      ],
+      "momenti": [
+        { "mesi": [10], "testo": "a ottobre la giornata mondiale degli animali porta domande sull'adozione" },
+        { "mesi": [7, 8], "testo": "d'estate il caldo e i viaggi mettono in difficoltà chi parte con l'animale" },
+        { "mesi": [12], "testo": "a dicembre i fuochi d'artificio spaventano cani e gatti e arrivano le richieste" },
+        { "mesi": [1], "testo": "a gennaio ripartono i controlli e i richiami dei vaccini" },
+        { "mesi": [4], "testo": "ad aprile arrivano i cuccioli e le prime visite" }
+      ],
+      "dietro": [
+        "la scheda dell'animale con peso e data",
+        "lo stetoscopio appoggiato sul torace",
+        "la bilancia per animali azzerata",
+        "il lettino pulito dopo ogni visita",
+        "il richiamo scritto in agenda"
+      ],
+      "prodotti": [
+        "la visita generale",
+        "il piano vaccinale",
+        "l'igiene dentale",
+        "la sterilizzazione",
+        "la prima visita del cucciolo"
+      ],
+      "percorso": [
+        "come funziona una prima visita: si raccoglie la storia dell'animale, si pesa, si visita e si spiega cosa serve",
+        "come funziona un piano vaccinale: calendario scritto, richiami segnati e controlli dello stato di salute",
+        "come funziona un controllo annuale: peso, denti, pelo e comportamento, con il confronto rispetto all'anno prima"
+      ]
+    },
+    {
+      "id": "medicina-estetica",
+      "nome": "Medicina estetica",
+      "categoria": "sanitario",
+      "note_categoria": "Atto medico: art. 1 comma 525 legge 145/2018. Nessuna promessa di risultato, nessun prima e dopo, nessuna offerta o urgenza, nessuna indicazione personalizzata in un post.",
+      "sinonimi": ["medicina estetica", "estetica medica", "botulino", "filler", "peeling", "laser", "mesoterapia", "trattamenti viso medico"],
+      "parole_chiave": ["visita", "trattamento", "indicazione", "controindicazioni", "cute", "controllo", "consenso", "routine"],
+      "problemi": [
+        "il paziente chiede un trattamento visto online senza sapere se è indicato",
+        "il risultato atteso non è chiaro e nessuno lo scrive",
+        "il paziente confronta solo i prezzi e sceglie in base al costo",
+        "dopo il trattamento non si sa cosa evitare nelle prime ore",
+        "chi ha una pelle sensibile non sa quali prodotti usare"
+      ],
+      "dubbi": [
+        "«Basta una seduta per cambiare tutto»",
+        "«Il trattamento estetico non ha effetti indesiderati»",
+        "«Se costa meno, il prodotto è lo stesso»",
+        "«Il risultato è uguale per tutti»",
+        "«Non serve la visita prima del trattamento»"
+      ],
+      "momenti": [
+        { "mesi": [5, 6], "testo": "tra maggio e giugno aumentano le richieste prima dell'estate" },
+        { "mesi": [9], "testo": "a settembre si riprende la routine dopo il sole" },
+        { "mesi": [1], "testo": "a gennaio si parla di pelle dopo le feste" },
+        { "mesi": [3], "testo": "a marzo si prepara la pelle per i primi giorni di sole" },
+        { "mesi": [11], "testo": "a novembre il cambio di stagione porta richieste sulla pelle secca" }
+      ],
+      "dietro": [
+        "la visita con la cartella compilata a mano",
+        "il consenso informato letto insieme al paziente",
+        "il frigorifero con i prodotti tracciati",
+        "la stanza con la luce regolata e il lettino preparato",
+        "il controllo scritto a distanza di giorni"
+      ],
+      "prodotti": [
+        "la visita di valutazione",
+        "il trattamento del viso",
+        "il percorso di più sedute",
+        "il controllo dopo il trattamento",
+        "la consulenza sulla routine quotidiana"
+      ],
+      "percorso": [
+        "come funziona una visita di valutazione: storia clinica, esame della cute, indicazioni e controindicazioni spiegate",
+        "come si costruisce un percorso: obiettivo realistico scritto, sedute distanziate e controlli programmati",
+        "come funziona il consenso informato: cosa si firma, cosa si può chiedere e quando si può rinunciare"
+      ]
+    },
+    {
+      "id": "generico",
+      "nome": "Settore generico",
+      "categoria": "generale",
+      "sinonimi": [],
+      "parole_chiave": [],
+      "problemi": [
+        "il cliente arriva con un'idea vaga e poche informazioni",
+        "il prezzo sembra alto finché non si vede il lavoro",
+        "i tempi promessi non coincidono con quelli reali",
+        "le richieste arrivano tutte insieme e nessuna è urgente davvero",
+        "il valore di quello che fai non si vede dall'esterno"
+      ],
+      "dubbi": [
+        "«Basta poco per farlo da soli»",
+        "«Chi lo fa di mestiere costa troppo»",
+        "«Tanto il risultato è lo stesso»",
+        "«Online si trova tutto a meno»",
+        "«Non serve spiegare, si vede che è fatto bene»"
+      ],
+      "momenti": [
+        { "mesi": [1], "testo": "a gennaio si riparte con i progetti fermi da mesi" },
+        { "mesi": [4, 5], "testo": "tra aprile e maggio le richieste aumentano e i tempi si allungano" },
+        { "mesi": [9], "testo": "a settembre riparte il lavoro dopo la pausa estiva" },
+        { "mesi": [11, 12], "testo": "tra novembre e dicembre si chiude l'anno e si prenota per l'anno nuovo" },
+        { "mesi": [7, 8], "testo": "d'estate i tempi cambiano e i clienti sono diversi" }
+      ],
+      "dietro": [
+        "il lavoro rifatto perché non era come doveva essere",
+        "la lista dei controlli prima di consegnare",
+        "il primo tentativo, quello che nessuno vede",
+        "gli strumenti usati ogni giorno",
+        "il tempo perso per un dettaglio che sembrava piccolo"
+      ],
+      "prodotti": [
+        "il servizio principale",
+        "il pacchetto completo",
+        "la consulenza di primo incontro",
+        "il lavoro su misura",
+        "l'assistenza dopo la consegna"
+      ],
+      "prima_dopo": [
+        { "prima": "una richiesta fatta di fretta", "dopo": "la stessa richiesta chiarita con tre domande" },
+        { "prima": "un lavoro consegnato senza controllo", "dopo": "lo stesso lavoro con la lista controllata" },
+        { "prima": "un preventivo a voce", "dopo": "lo stesso preventivo scritto voce per voce" }
+      ]
+    }
+  ]
+}

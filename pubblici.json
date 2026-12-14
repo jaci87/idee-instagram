@@ -1,0 +1,427 @@
+{
+  "versione": "2.0",
+  "aggiornato_al": "dicembre 2026",
+  "note": "Pacchetti pubblico per la modalità locale. Ogni voce è una frase pronta: minuscola, senza punto finale, così entra nei modelli senza errori di concordanza.",
+  "pubblici": [
+    {
+      "id": "mamme-papa",
+      "nome": "Mamme e papà",
+      "sinonimi": ["mamma", "mamme", "papà", "papa", "genitori", "genitore", "famiglie", "famiglia", "figli", "bambini", "neogenitori", "neomamme", "mamme tra i 30 e i 45 anni"],
+      "bisogni": [
+        "ha poco tempo e deve decidere in fretta",
+        "vuole una cosa che vada bene anche ai bambini",
+        "cerca un posto dove non sentirsi giudicata",
+        "ha bisogno di sapere in anticipo quanto spende",
+        "vuole qualcosa di buono senza passare due ore in cucina"
+      ],
+      "obiezioni": [
+        "«Costa troppo per quello che è»",
+        "«Non ho tempo di pensarci»",
+        "«Con i bambini non è mai semplice»",
+        "«Ne parlano tutti, quindi sarà una moda»",
+        "«Rischio di sbagliare e buttare via i soldi»"
+      ],
+      "linguaggio": [
+        "parole semplici, niente gergo tecnico",
+        "frasi brevi, con un esempio concreto per ognuna",
+        "un tono rassicurante, mai da lezione"
+      ],
+      "momenti": [
+        "la sera dopo le 21, quando i bambini dormono",
+        "la pausa pranzo, tra le 13 e le 14",
+        "il sabato mattina",
+        "la domenica pomeriggio"
+      ]
+    },
+    {
+      "id": "studenti",
+      "nome": "Studenti",
+      "sinonimi": ["studente", "studenti", "università", "universitario", "liceo", "scuola", "matricole", "under 25", "fuori sede"],
+      "bisogni": [
+        "spende poco e vuole capire subito se vale la pena",
+        "cerca una scorciatoia che non gli faccia perdere tempo",
+        "si fida più di un coetaneo che di un esperto",
+        "vuole imparare qualcosa da rifare la sera stessa",
+        "ha bisogno di esempi brevi e visivi"
+      ],
+      "obiezioni": [
+        "«Non ho budget»",
+        "«È troppo lungo, non lo leggo»",
+        "«Lo fanno tutti e non funziona»",
+        "«Non so se mi servirà davvero»",
+        "«Lo faccio dopo gli esami»"
+      ],
+      "linguaggio": [
+        "frasi corte, verbi all'imperativo",
+        "esempi presi dalla vita di tutti i giorni",
+        "nessuna parola da ufficio"
+      ],
+      "momenti": [
+        "la sera tardi, dopo le 23",
+        "tra una lezione e l'altra",
+        "la domenica sera",
+        "durante le sessioni d'esame, quando cerca distrazione"
+      ]
+    },
+    {
+      "id": "giovani-professionisti",
+      "nome": "Giovani professionisti",
+      "sinonimi": ["giovani professionisti", "giovane professionista", "impiegati", "professionisti", "under 35", "carriera", "smart working", "freelance"],
+      "bisogni": [
+        "vuole ottimizzare il poco tempo libero",
+        "cerca qualcosa che lo faccia sembrare competente",
+        "ha bisogno di esempi pratici da riusare al lavoro",
+        "teme di perdere tempo con cose inutili",
+        "vuole capire il rapporto tra prezzo e risultato"
+      ],
+      "obiezioni": [
+        "«Non ho tempo per questo»",
+        "«Sembra una cosa da esperti»",
+        "«Ne parlo dopo, ora ho una scadenza»",
+        "«Costa troppo per quello che serve»",
+        "«Non so se vale per il mio caso»"
+      ],
+      "linguaggio": [
+        "frasi dirette, con una conclusione chiara",
+        "niente giri di parole, un'idea per frase",
+        "esempi con numeri e tempi"
+      ],
+      "momenti": [
+        "la mattina presto, prima del lavoro",
+        "la pausa pranzo",
+        "la sera tra le 21 e le 23",
+        "il sabato mattina"
+      ]
+    },
+    {
+      "id": "over-60",
+      "nome": "Over 60",
+      "sinonimi": ["over 60", "anziani", "pensionati", "nonni", "terza età", "60 anni", "adulti", "over 65"],
+      "bisogni": [
+        "vuole capire bene prima di decidere",
+        "cerca qualcuno che spieghi con calma e senza fretta",
+        "si fida della persona più che della marca",
+        "vuole sapere se serve davvero",
+        "apprezza il rispetto e la chiarezza"
+      ],
+      "obiezioni": [
+        "«Queste cose le capiscono solo i giovani»",
+        "«Non voglio essere preso in giro»",
+        "«Ho già provato e non ha funzionato»",
+        "«Preferisco chiedere di persona»",
+        "«Costa troppo per quello che serve»"
+      ],
+      "linguaggio": [
+        "frasi complete e tranquille",
+        "niente parole inglesi",
+        "spiegare ogni passaggio, senza dare per scontato nulla"
+      ],
+      "momenti": [
+        "la mattina tra le 9 e le 11",
+        "il primo pomeriggio",
+        "la domenica mattina",
+        "dopo il telegiornale della sera"
+      ]
+    },
+    {
+      "id": "piccoli-imprenditori",
+      "nome": "Piccoli imprenditori",
+      "sinonimi": ["imprenditori", "piccole imprese", "artigiani", "titolari", "ditte", "partita iva", "negozianti", "aziende"],
+      "bisogni": [
+        "vuole capire se quello che compra porta clienti",
+        "ha bisogno di soluzioni che funzionino senza un team",
+        "cerca prove, non promesse",
+        "vuole sapere quanto tempo richiede davvero",
+        "teme di spendere senza misurare il risultato"
+      ],
+      "obiezioni": [
+        "«Non ho tempo da perdere in cose che non rendono»",
+        "«L'ho già provato con un fornitore e non ha funzionato»",
+        "«Costa troppo per una piccola azienda»",
+        "«Non so da dove iniziare»",
+        "«Non è il mio settore»"
+      ],
+      "linguaggio": [
+        "frasi concrete, con numeri e tempi",
+        "nessun tecnicismo inutile",
+        "una sola idea per frase, con una conclusione operativa"
+      ],
+      "momenti": [
+        "la mattina prima dell'apertura",
+        "la pausa pranzo",
+        "la sera dopo la chiusura",
+        "la domenica, quando si fanno i conti"
+      ]
+    },
+    {
+      "id": "sportivi",
+      "nome": "Sportivi",
+      "sinonimi": ["sportivi", "sportivo", "atleti", "runner", "corsa", "palestra", "ciclisti", "nuoto", "allenamento", "maratona"],
+      "bisogni": [
+        "vuole capire se serve davvero al suo allenamento",
+        "cerca dettagli tecnici verificabili",
+        "teme di farsi male e perdere settimane",
+        "vuole un risultato misurabile in poco tempo",
+        "si fida di chi mostra i propri numeri"
+      ],
+      "obiezioni": [
+        "«Non ho tempo per aggiungere un'altra cosa»",
+        "«Lo faccio già in un altro modo»",
+        "«Queste cose servono solo ai professionisti»",
+        "«Mi sono fatto male l'ultima volta»",
+        "«Quanto costa e quando lo vedo?»"
+      ],
+      "linguaggio": [
+        "frasi brevi e ritmate",
+        "numeri concreti: serie, tempi, metri",
+        "niente promesse, solo quello che si vede"
+      ],
+      "momenti": [
+        "la mattina presto, prima dell'allenamento",
+        "la sera dopo l'allenamento",
+        "la domenica mattina",
+        "il lunedì, quando si pianifica la settimana"
+      ]
+    },
+    {
+      "id": "coppie-sposi",
+      "nome": "Coppie e sposi",
+      "sinonimi": ["coppie", "sposi", "matrimonio", "fidanzati", "nozze", "sposarsi", "lista nozze", "anniversario", "convivenza"],
+      "bisogni": [
+        "deve decidere insieme e in fretta",
+        "vuole che tutto vada bene nel giorno stabilito",
+        "teme di spendere troppo e di pentirsene",
+        "cerca qualcuno che tenga i tempi al posto suo",
+        "confronta molte opzioni e perde la bussola"
+      ],
+      "obiezioni": [
+        "«La data è ancora lontana»",
+        "«Lo abbiamo già visto con un altro fornitore»",
+        "«Costa troppo rispetto al preventivo iniziale»",
+        "«Non vogliamo cose troppo appariscenti»",
+        "«Chi decide cosa, io o lei?»"
+      ],
+      "linguaggio": [
+        "frasi tranquille, che parlano a due persone",
+        "esempi con date e tempi",
+        "niente pressione e niente urgenza"
+      ],
+      "momenti": [
+        "la sera, dopo cena",
+        "la domenica pomeriggio",
+        "il lunedì, quando si fanno i conti del weekend",
+        "tra novembre e gennaio, quando si prenota per l'anno dopo"
+      ]
+    },
+    {
+      "id": "turisti",
+      "nome": "Turisti",
+      "sinonimi": ["turisti", "turista", "viaggiatori", "vacanza", "weekend fuori", "visitatori", "in vacanza", "gita"],
+      "bisogni": [
+        "ha poco tempo e vuole una cosa che vale la pena",
+        "cerca un consiglio pratico e onesto",
+        "non conosce il posto e si fida di chi ci vive",
+        "vuole portare a casa un ricordo",
+        "teme di finire nella trappola per turisti"
+      ],
+      "obiezioni": [
+        "«Sono qui solo due giorni»",
+        "«L'ho già visto in un altro posto»",
+        "«Preferisco quello che consiglia la guida»",
+        "«Costa più che a casa mia»",
+        "«Non so se trovo posto»"
+      ],
+      "linguaggio": [
+        "frasi semplici, comprensibili anche a chi non è del posto",
+        "niente espressioni locali senza spiegazione",
+        "indicazioni pratiche: orari, tempi, come arrivare"
+      ],
+      "momenti": [
+        "la sera, quando pianifica il giorno dopo",
+        "la mattina a colazione",
+        "il venerdì, prima di partire",
+        "durante i ponti e le feste"
+      ]
+    },
+    {
+      "id": "appassionati-moda",
+      "nome": "Appassionati di moda",
+      "sinonimi": ["moda", "fashion", "appassionati di moda", "stile", "outfit", "trend", "look", "abbigliamento", "stilisti"],
+      "bisogni": [
+        "cerca un punto di vista, non un catalogo",
+        "vuole capire come e perché è fatto un capo",
+        "teme di comprare qualcosa che non userà",
+        "apprezza i dettagli e la storia del prodotto",
+        "si annoia con i contenuti tutti uguali"
+      ],
+      "obiezioni": [
+        "«Questo l'ho già visto ovunque»",
+        "«Non è per il mio corpo»",
+        "«Costa troppo per quello che è»",
+        "«Non è il mio stile»",
+        "«Lo trovo a meno altrove»"
+      ],
+      "linguaggio": [
+        "frasi precise, con il nome giusto dei materiali",
+        "un'opinione chiara, senza inseguire tutti",
+        "niente elenchi di prodotti senza un perché"
+      ],
+      "momenti": [
+        "la sera, tra le 21 e le 23",
+        "la domenica pomeriggio",
+        "durante le settimane della moda",
+        "il sabato mattina"
+      ]
+    },
+    {
+      "id": "giovani-serata",
+      "nome": "Giovani che escono la sera (18-30)",
+      "sinonimi": ["giovani", "ragazzi", "18-30", "giovani che escono", "serata", "amici", "universitari", "ventenni", "trentenni"],
+      "bisogni": [
+        "cerca un posto o un'idea per la serata",
+        "vuole sapere se l'atmosfera è giusta prima di andare",
+        "decide in gruppo e in pochi minuti",
+        "teme di spendere tanto e non divertirsi",
+        "si fida di chi mostra la serata vera"
+      ],
+      "obiezioni": [
+        "«Ci sarà troppa fila»",
+        "«Non è il nostro tipo di posto»",
+        "«Costa troppo per una serata»",
+        "«L'ho visto e sembrava vuoto»",
+        "«Lo decidiamo all'ultimo»"
+      ],
+      "linguaggio": [
+        "frasi brevi e informali, senza esagerare",
+        "nessun invito a bere o a esagerare",
+        "orari e informazioni pratiche in chiaro"
+      ],
+      "momenti": [
+        "il giovedì, quando si decide il weekend",
+        "il venerdì pomeriggio",
+        "il sabato sera, prima di uscire",
+        "la domenica, ricordando la serata"
+      ]
+    },
+    {
+      "id": "cocktail-locali",
+      "nome": "Appassionati di cocktail e locali",
+      "sinonimi": ["cocktail", "drink", "locali", "mixology", "appassionati di cocktail", "bartender", "aperitivo", "serata al bar"],
+      "bisogni": [
+        "vuole scoprire un drink o un posto nuovo",
+        "apprezza la tecnica e gli ingredienti",
+        "cerca un'atmosfera precisa, non solo un locale",
+        "teme di trovare posto e di spendere troppo",
+        "si fida di chi conosce le dosi"
+      ],
+      "obiezioni": [
+        "«Lo so fare anch'io a casa»",
+        "«È troppo caro per un drink»",
+        "«Ci sarà confusione e non si parla»",
+        "«Non bevo alcolici»",
+        "«Non è il mio genere di locale»"
+      ],
+      "linguaggio": [
+        "parole precise su ingredienti e dosi",
+        "nessun invito a bere molto o a guidare",
+        "attenzione anche alle proposte analcoliche"
+      ],
+      "momenti": [
+        "il giovedì sera, quando si sceglie dove andare",
+        "il venerdì dopo il lavoro",
+        "il sabato pomeriggio",
+        "la domenica sera, con calma"
+      ]
+    },
+    {
+      "id": "clienti-lusso",
+      "nome": "Clienti del lusso",
+      "sinonimi": ["clienti del lusso", "clientela alto spendente", "lusso", "collezionisti", "clienti esigenti", "alta gamma", "clienti premium"],
+      "bisogni": [
+        "vuole capire il valore di quello che compra",
+        "cerca un rapporto personale e discreto",
+        "apprezza la storia e la mano di chi lavora",
+        "teme di essere trattato come un numero",
+        "vuole un oggetto che duri e si possa curare"
+      ],
+      "obiezioni": [
+        "«Il prezzo non è giustificato»",
+        "«Non so se è il mio stile»",
+        "«Preferisco aspettare la nuova collezione»",
+        "«Ci penso, magari più avanti»",
+        "«Ho già chi mi segue»"
+      ],
+      "linguaggio": [
+        "tono misurato, mai insistente",
+        "nessuna parola legata a sconti o urgenza",
+        "attenzione ai materiali, alla cura e ai tempi"
+      ],
+      "momenti": [
+        "la mattina, con calma",
+        "il tardo pomeriggio",
+        "il sabato",
+        "prima delle feste, senza fretta"
+      ]
+    },
+    {
+      "id": "salute-prevenzione",
+      "nome": "Persone con un problema di salute o in prevenzione",
+      "sinonimi": ["pazienti", "persone con un problema di salute", "prevenzione", "sintomi", "dolore", "controlli", "salute", "malattia", "benessere"],
+      "bisogni": [
+        "vuole capire cosa sta succedendo senza allarmarsi",
+        "cerca informazioni chiare e verificabili",
+        "teme di perdere tempo con qualcosa che non serve",
+        "vuole sapere quando è il caso di rivolgersi a un professionista",
+        "si fida di chi spiega senza promettere miracoli"
+      ],
+      "obiezioni": [
+        "«Ho paura di quello che potrei scoprire»",
+        "«Non ho tempo per un controllo»",
+        "«Passa da solo, aspetto»",
+        "«Ho letto cose diverse online»",
+        "«Non so a chi rivolgermi»"
+      ],
+      "linguaggio": [
+        "frasi chiare, senza parole allarmanti",
+        "nessuna promessa e nessuna diagnosi",
+        "sempre un invito a rivolgersi a un professionista"
+      ],
+      "momenti": [
+        "la sera, quando cerca risposte con calma",
+        "la mattina presto",
+        "la domenica",
+        "dopo una visita o un esame"
+      ]
+    },
+    {
+      "id": "generico",
+      "nome": "Il tuo pubblico",
+      "sinonimi": [],
+      "bisogni": [
+        "vuole capire in fretta se quello che offri serve",
+        "cerca un esempio concreto prima di fidarsi",
+        "ha bisogno di sapere quanto tempo e quanto costa",
+        "teme di sbagliare e perdere tempo",
+        "si fida di chi racconta anche i lati scomodi"
+      ],
+      "obiezioni": [
+        "«Non fa per me»",
+        "«Costa troppo»",
+        "«Non ho tempo»",
+        "«Sarà come tutti gli altri»",
+        "«Non so da dove iniziare»"
+      ],
+      "linguaggio": [
+        "frasi brevi e concrete",
+        "un esempio per ogni affermazione",
+        "nessun gergo tecnico"
+      ],
+      "momenti": [
+        "la sera tra le 20 e le 22",
+        "la pausa pranzo",
+        "la domenica pomeriggio",
+        "la mattina presto"
+      ]
+    }
+  ]
+}

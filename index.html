@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Idee Instagram</title>
+<meta name="description" content="Genera idee di contenuto per Instagram secondo i criteri 2026. Funziona offline.">
+<meta name="theme-color" content="#fbfaf8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14130f" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Idee IG">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icone/icona.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icone/icona-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="salta" href="#contenuto">Vai al contenuto</a>
+
+<header class="topbar">
+  <div class="brand">
+    <svg viewBox="0 0 24 24" aria-hidden="true" class="brand-icona"><path d="M12 2.7c-3.4 0-6.1 2.6-6.1 5.9 0 2.2 1.2 3.7 2.3 4.8.6.6 1 1.2 1 1.9v.5h5.6v-.5c0-.7.4-1.3 1-1.9 1.1-1.1 2.3-2.6 2.3-4.8 0-3.3-2.7-5.9-6.1-5.9Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9.6 18.5h4.8M10.4 21h3.2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M18.6 4.2l.7-1.6.7 1.6 1.6.7-1.6.7-.7 1.6-.7-1.6-1.6-.7 1.6-.7Z" fill="currentColor"/></svg>
+    <span>Idee Instagram</span>
+  </div>
+  <div class="modo">
+    <div class="switch" role="group" aria-label="Modalità di generazione">
+      <button type="button" id="modo-locale" aria-pressed="true">Locale</button>
+      <button type="button" id="modo-ai" aria-pressed="false" disabled title="AI disponibile in futuro">AI</button>
+    </div>
+    <span class="nota-ai" id="nota-ai">AI disponibile in futuro</span>
+  </div>
+</header>
+
+<div id="banner-aggiornamento" class="banner-aggiornamento" role="status" hidden>
+  <span>Aggiornamento disponibile</span>
+  <button type="button" class="bottone-piccolo" id="ricarica-aggiornamento">Ricarica</button>
+</div>
+
+<nav class="tabs" role="tablist" aria-label="Sezioni">
+  <button role="tab" id="tab-genera" aria-controls="vista-genera" aria-selected="true" data-vista="genera">Genera</button>
+  <button role="tab" id="tab-preferiti" aria-controls="vista-preferiti" aria-selected="false" data-vista="preferiti">Preferiti <span class="conteggio" id="conteggio-preferiti" hidden>0</span></button>
+  <button role="tab" id="tab-check" aria-controls="vista-check" aria-selected="false" data-vista="check">Prima di pubblicare</button>
+  <button role="tab" id="tab-misura" aria-controls="vista-misura" aria-selected="false" data-vista="misura">Cosa misurare</button>
+  <button role="tab" id="tab-impostazioni" aria-controls="vista-impostazioni" aria-selected="false" data-vista="impostazioni">Impostazioni</button>
+  <button role="tab" id="tab-fonti" aria-controls="vista-fonti" aria-selected="false" data-vista="fonti">Fonti</button>
+</nav>
+
+<main id="contenuto">
+
+  <!-- GENERA -->
+  <section id="vista-genera" role="tabpanel" aria-labelledby="tab-genera" class="vista" tabindex="-1">
+    <div class="layout-genera">
+
+      <div class="colonna-form">
+        <h1 class="titolo-pagina">Nuove idee, con criterio.</h1>
+        <p class="sottotitolo">Compila i campi. L'app costruisce 5 idee con angoli diversi e le controlla rispetto alle regole di Instagram.</p>
+
+        <form id="form-idee" novalidate>
+          <div class="campo">
+            <label for="settore">Settore o nicchia <span class="obblig">(obbligatorio)</span></label>
+            <input type="text" id="settore" name="settore" autocomplete="off" required placeholder="Es. pasticceria artigianale" aria-describedby="aiuto-settore">
+            <p class="aiuto" id="aiuto-settore">Due o tre parole bastano.</p>
+          </div>
+
+          <div class="campo">
+            <label for="pubblico">Pubblico di riferimento <span class="obblig">(obbligatorio)</span></label>
+            <input type="text" id="pubblico" name="pubblico" autocomplete="off" required placeholder="Es. mamme tra i 30 e i 45 anni">
+          </div>
+
+          <div class="campo">
+            <label for="obiettivo">Obiettivo <span class="obblig">(obbligatorio)</span></label>
+            <select id="obiettivo" name="obiettivo" required>
+              <option value="">Scegli un obiettivo…</option>
+              <option value="scoprire">Farmi scoprire da nuove persone</option>
+              <option value="legame">Far crescere il legame con chi mi segue</option>
+              <option value="conversazioni">Far nascere conversazioni</option>
+              <option value="vendere">Vendere o portare contatti</option>
+              <option value="autorevolezza">Costruire autorevolezza</option>
+            </select>
+          </div>
+
+          <fieldset class="campo">
+            <legend>Formato</legend>
+            <div class="scelte scelte-riga">
+              <label class="pallino"><input type="radio" name="formato" value="Reel"><span>Reel</span></label>
+              <label class="pallino"><input type="radio" name="formato" value="Carosello"><span>Carosello</span></label>
+              <label class="pallino"><input type="radio" name="formato" value="Post foto"><span>Post foto</span></label>
+              <label class="pallino"><input type="radio" name="formato" value="Storia"><span>Storia</span></label>
+              <label class="pallino"><input type="radio" name="formato" value="Scegli tu" checked><span>Scegli tu</span></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="campo">
+            <legend>Tipo di contenuto <span class="obblig">(anche più di uno)</span></legend>
+            <div class="scelte scelte-riga">
+              <label class="pallino"><input type="checkbox" name="tipo" value="Educativo" checked><span>Educativo</span></label>
+              <label class="pallino"><input type="checkbox" name="tipo" value="Promozionale"><span>Promozionale</span></label>
+              <label class="pallino"><input type="checkbox" name="tipo" value="Personale"><span>Personale</span></label>
+              <label class="pallino"><input type="checkbox" name="tipo" value="Intrattenimento"><span>Intrattenimento</span></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="campo">
+            <legend>Tono</legend>
+            <div class="scelte scelte-riga">
+              <label class="pallino"><input type="radio" name="tono" value="autorevole" checked><span>Autorevole</span></label>
+              <label class="pallino"><input type="radio" name="tono" value="amichevole"><span>Amichevole</span></label>
+              <label class="pallino"><input type="radio" name="tono" value="ironico"><span>Ironico</span></label>
+              <label class="pallino"><input type="radio" name="tono" value="ispirazionale"><span>Ispirazionale</span></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="campo">
+            <legend>Stile di produzione</legend>
+            <div class="scelte scelte-riga">
+              <label class="pallino"><input type="radio" name="stile" value="Spontaneo" checked><span>Spontaneo <small>girato col telefono</small></span></label>
+              <label class="pallino"><input type="radio" name="stile" value="Curato"><span>Curato</span></label>
+            </div>
+          </fieldset>
+
+          <details class="facoltativi">
+            <summary>Campi facoltativi</summary>
+            <div class="campo">
+              <label for="prodotto">Prodotto o servizio da promuovere</label>
+              <input type="text" id="prodotto" name="prodotto" autocomplete="off" placeholder="Es. torta su ordinazione">
+            </div>
+            <div class="campo">
+              <label for="parole">Parole chiave da usare</label>
+              <input type="text" id="parole" name="parole" autocomplete="off" placeholder="Separate da virgole">
+            </div>
+            <div class="campo">
+              <label for="evitare">Cose da evitare</label>
+              <input type="text" id="evitare" name="evitare" autocomplete="off" placeholder="Es. parlare di prezzi, tagliare i carboidrati">
+            </div>
+          </details>
+          <button type="submit" class="bottone bottone-principale bottone-genera-largo" id="genera-idee-desktop" disabled>Genera idee</button>
+        </form>
+      </div>
+
+      <div class="colonna-risultati">
+        <div class="barra-risultati">
+          <h2 id="titolo-risultati">Le tue 5 idee</h2>
+          <div class="filtri" id="filtri" role="group" aria-label="Filtra per tipo di contenuto" hidden>
+            <button type="button" class="chip chip-attivo" data-filtro="tutti">Tutti</button>
+            <button type="button" class="chip" data-filtro="Educativo">Educativo</button>
+            <button type="button" class="chip" data-filtro="Promozionale">Promozionale</button>
+            <button type="button" class="chip" data-filtro="Personale">Personale</button>
+            <button type="button" class="chip" data-filtro="Intrattenimento">Intrattenimento</button>
+          </div>
+        </div>
+
+        <p id="riconoscimento" class="nota-piccola" hidden></p>
+
+        <div id="proposta-pacchetto" class="proposta-pacchetto" hidden>
+          <p>Vuoi creare il pacchetto per «<strong id="proposta-nome"></strong>»? Così le prossime idee saranno più precise.</p>
+          <button type="button" class="bottone-piccolo" id="proposta-crea">Crea il pacchetto</button>
+        </div>
+
+        <div id="stato-caricamento" class="stato-caricamento" hidden>
+          <span class="spinner" aria-hidden="true"></span>
+          <span id="testo-caricamento">Sto generando 5 idee…</span>
+        </div>
+
+        <p id="stato-vuoto" class="stato-vuoto">Le idee compaiono qui. Compila settore, pubblico e obiettivo per iniziare.</p>
+
+        <div id="risultati" class="risultati" aria-live="polite"></div>
+
+        <div id="azioni-risultati" class="azioni-risultati" hidden>
+          <button type="button" class="bottone bottone-secondario" id="copia-tutte">Copia tutte</button>
+          <button type="button" class="bottone bottone-secondario" id="genera-di-nuovo">Genera di nuovo</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="barra-fissa">
+      <button type="button" class="bottone bottone-principale" id="genera-idee" disabled>Genera idee</button>
+    </div>
+  </section>
+
+  <!-- PREFERITI -->
+  <section id="vista-preferiti" role="tabpanel" aria-labelledby="tab-preferiti" class="vista" tabindex="-1" hidden>
+    <h1 class="titolo-pagina">Preferiti</h1>
+    <p class="sottotitolo">Salvati solo su questo dispositivo. Esportali per portarli su un altro telefono o sul PC.</p>
+    <div class="riga-bottoni">
+      <button type="button" class="bottone bottone-secondario" id="esporta-txt">Esporta .txt</button>
+      <button type="button" class="bottone bottone-secondario" id="esporta-json">Esporta .json</button>
+      <label class="bottone bottone-secondario bottone-file">Importa .json<input type="file" id="importa-json" accept="application/json,.json"></label>
+    </div>
+    <p id="stato-preferiti" class="stato-vuoto">Non hai ancora salvato idee. Apri un'idea e tocca «Salva nei preferiti».</p>
+    <div id="lista-preferiti" class="risultati"></div>
+  </section>
+
+  <!-- PRIMA DI PUBBLICARE -->
+  <section id="vista-check" role="tabpanel" aria-labelledby="tab-check" class="vista" tabindex="-1" hidden>
+    <h1 class="titolo-pagina">Prima di pubblicare</h1>
+    <p class="sottotitolo">Spunta le voci una per una. Le spunte restano su questo dispositivo.</p>
+    <ul class="checklist" id="checklist"></ul>
+    <p class="nota-piccola" id="check-riepilogo" aria-live="polite"></p>
+  </section>
+
+  <!-- COSA MISURARE -->
+  <section id="vista-misura" role="tabpanel" aria-labelledby="tab-misura" class="vista" tabindex="-1" hidden>
+    <h1 class="titolo-pagina">Cosa misurare</h1>
+    <p class="sottotitolo">Tre numeri bastano. Contano i rapporti, non i totali.</p>
+    <div id="metriche" class="metriche"></div>
+  </section>
+
+  <!-- IMPOSTAZIONI -->
+  <section id="vista-impostazioni" role="tabpanel" aria-labelledby="tab-impostazioni" class="vista" tabindex="-1" hidden>
+    <h1 class="titolo-pagina">Impostazioni</h1>
+    <p class="sottotitolo">La modalità locale funziona sempre, anche offline e senza chiave. La modalità AI sarà disponibile in futuro: i campi qui sotto sono già pronti e restano disattivati.</p>
+    <div class="impostazioni">
+      <p class="nota-ai" id="avviso-ai">AI disponibile in futuro: fornitore, modello e chiave non sono attivi.</p>
+      <div class="campo">
+        <label for="fornitore">Fornitore AI</label>
+        <select id="fornitore">
+          <option value="gemini">Google Gemini</option>
+          <option value="anthropic">Anthropic (Claude)</option>
+          <option value="openrouter">OpenRouter</option>
+        </select>
+      </div>
+
+      <div class="campo">
+        <label for="modello">Modello</label>
+        <input type="text" id="modello" autocomplete="off" spellcheck="false">
+        <p class="aiuto" id="aiuto-modello">Puoi cambiare il nome del modello in qualsiasi momento.</p>
+      </div>
+
+      <div class="campo">
+        <label for="chiave">Chiave API</label>
+        <div class="campo-chiave">
+          <input type="password" id="chiave" autocomplete="off" spellcheck="false" placeholder="Incolla qui la chiave">
+          <button type="button" class="bottone-piccolo" id="mostra-chiave" aria-pressed="false">Mostra</button>
+        </div>
+        <p class="aiuto" id="stato-chiave">Nessuna chiave salvata.</p>
+      </div>
+
+      <div class="riga-bottoni">
+        <button type="button" class="bottone bottone-secondario" id="prova-connessione">Prova connessione</button>
+        <button type="button" class="bottone bottone-secondario" id="cancella-chiave">Cancella chiave</button>
+      </div>
+
+      <p class="nota-privacy">La chiave resta solo su questo dispositivo, in <code>localStorage</code>. Non finisce mai nei preferiti, nelle esportazioni o nei preferiti del browser. Viaggia solo verso il fornitore che hai scelto.</p>
+    </div>
+
+    <div class="blocco-settori" id="blocco-settori">
+      <h2>Settori e pubblici</h2>
+      <p class="aiuto">Crea un pacchetto per un settore che non c'è. Funziona subito, anche offline, senza toccare i file.</p>
+
+      <div class="campo">
+        <label for="pac-simile-scelta">Parti da un settore simile</label>
+        <div class="campo-chiave">
+          <select id="pac-simile-scelta"></select>
+          <button type="button" class="bottone-piccolo" id="pac-simile">Copia nel modulo</button>
+        </div>
+        <p class="aiuto">Copia il pacchetto scelto nel modulo: poi cambi quello che serve.</p>
+      </div>
+
+      <div class="campo">
+        <label for="pac-nome">Nome del settore</label>
+        <input type="text" id="pac-nome" autocomplete="off" placeholder="Es. fattoria didattica">
+      </div>
+
+      <div class="campo">
+        <label for="pac-categoria">Categoria</label>
+        <select id="pac-categoria">
+          <option value="generale">Generale</option>
+          <option value="alcolici">Alcolici</option>
+          <option value="lusso">Lusso</option>
+          <option value="sanitario">Sanitario</option>
+        </select>
+        <p class="aiuto">La categoria decide le regole da rispettare.</p>
+      </div>
+
+      <div class="campo">
+        <label for="pac-sinonimi">Sinonimi</label>
+        <input type="text" id="pac-sinonimi" autocomplete="off" placeholder="Separati da virgola">
+      </div>
+
+      <div class="campo">
+        <label for="pac-parole">Parole chiave</label>
+        <input type="text" id="pac-parole" autocomplete="off" placeholder="Separate da virgola">
+      </div>
+
+      <div class="campo">
+        <label for="pac-problemi">Problemi tipici dei clienti</label>
+        <textarea id="pac-problemi" rows="5" placeholder="Una voce per riga"></textarea>
+      </div>
+
+      <div class="campo">
+        <label for="pac-dubbi">Dubbi o miti da sfatare</label>
+        <textarea id="pac-dubbi" rows="5" placeholder="Una voce per riga"></textarea>
+      </div>
+
+      <div class="campo">
+        <label for="pac-momenti">Momenti dell'anno</label>
+        <textarea id="pac-momenti" rows="4" placeholder="Una voce per riga, con il periodo"></textarea>
+      </div>
+
+      <div class="campo">
+        <label for="pac-dietro">Cose da mostrare nel dietro le quinte</label>
+        <textarea id="pac-dietro" rows="4" placeholder="Una voce per riga"></textarea>
+      </div>
+
+      <div class="campo">
+        <label for="pac-prodotti">Prodotti o servizi tipici</label>
+        <textarea id="pac-prodotti" rows="4" placeholder="Una voce per riga"></textarea>
+      </div>
+
+      <div class="campo" id="campo-prima-dopo">
+        <label for="pac-prima-dopo">Esempi di prima e dopo</label>
+        <textarea id="pac-prima-dopo" rows="3" placeholder="Una coppia per riga, separata da |"></textarea>
+        <p class="aiuto">Esempio: un lavoro consegnato senza controllo | lo stesso lavoro controllato voce per voce</p>
+      </div>
+
+      <div class="campo" id="campo-percorso" hidden>
+        <label for="pac-percorso">Come funziona un percorso</label>
+        <textarea id="pac-percorso" rows="3" placeholder="Una voce per riga"></textarea>
+        <p class="aiuto">Per i settori sanitari: si descrive il percorso, mai il prima e dopo dei pazienti.</p>
+      </div>
+
+      <div class="campo">
+        <label for="pac-regole">Regole del settore</label>
+        <textarea id="pac-regole" rows="2" placeholder="Es. niente prezzi nei post, niente nomi dei clienti"></textarea>
+        <p class="aiuto">L'avviso compare sotto ogni idea di questo settore.</p>
+      </div>
+
+      <div class="riga-bottoni">
+        <button type="button" class="bottone bottone-principale" id="pac-salva">Salva pacchetto</button>
+        <button type="button" class="bottone bottone-secondario" id="pac-nuovo">Svuota il modulo</button>
+        <button type="button" class="bottone bottone-secondario" id="pac-esporta">Esporta .json</button>
+        <label class="bottone bottone-secondario bottone-file">Importa .json<input type="file" id="pac-importa" accept="application/json,.json"></label>
+        <button type="button" class="bottone bottone-secondario" id="crea-pacchetto-ai" disabled title="AI disponibile in futuro">Crea pacchetto con AI</button>
+      </div>
+      <p class="nota-ai">AI disponibile in futuro</p>
+
+      <h3>I tuoi pacchetti</h3>
+      <div id="pac-lista" class="pac-lista"></div>
+    </div>
+  </section>
+
+  <!-- FONTI -->
+  <section id="vista-fonti" role="tabpanel" aria-labelledby="tab-fonti" class="vista" tabindex="-1" hidden>
+    <h1 class="titolo-pagina">Fonti</h1>
+    <p class="sottotitolo">Regole lette da <code>regole-instagram.json</code>. Aggiornamento: <strong id="data-aggiornamento">—</strong>.</p>
+    <div id="fonti-elenco" class="fonti"></div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>App personale, non affiliata a Instagram o Meta.</p>
+</footer>
+
+<div id="avviso" class="avviso" role="status" aria-live="polite" hidden></div>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

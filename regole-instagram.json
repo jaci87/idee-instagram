@@ -1,0 +1,147 @@
+{
+  "versione": "2.0",
+  "aggiornato_al": "dicembre 2026",
+  "note": "Questo file è la fonte unica delle regole. Puoi modificarlo senza toccare il codice: l'app lo legge all'avvio e lo salva in cache per l'uso offline.",
+  "regole": [
+    {
+      "id": "originale",
+      "testo": "Solo contenuti originali: foto e video girati dall'autore, grafiche progettate da lui, oppure contenuti altrui modificati in modo sostanziale (commento, umorismo aggiunto, contesto). Bordi, filigrane, velocità cambiata o la sola citazione dell'autore NON rendono originale un contenuto.",
+      "fonte": "https://creators.instagram.com/",
+      "tipo": "ufficiale"
+    },
+    {
+      "id": "ripubblicazione",
+      "testo": "Gli account che ripubblicano soprattutto contenuti altrui (Reels, foto e caroselli) non vengono consigliati a chi non li segue; tornano idonei quando la maggior parte dei contenuti degli ultimi 30 giorni è originale.",
+      "fonte": "https://creators.instagram.com/",
+      "tipo": "ufficiale"
+    },
+    {
+      "id": "qualita-reel",
+      "testo": "Niente Reel a bassa risoluzione, con filigrane di altre app, con bordi, senza audio, fatti soprattutto di testo o già pubblicati su Instagram: vengono mostrati meno.",
+      "fonte": "https://about.instagram.com/blog/",
+      "tipo": "ufficiale"
+    },
+    {
+      "id": "hashtag",
+      "testo": "Al massimo 5 hashtag per post, pochi e mirati.",
+      "fonte": "https://creators.instagram.com/",
+      "tipo": "ufficiale"
+    },
+    {
+      "id": "carosello-limite",
+      "testo": "Carosello: al massimo 20 elementi.",
+      "fonte": "https://about.instagram.com/blog/",
+      "tipo": "ufficiale"
+    },
+    {
+      "id": "trial-reel",
+      "testo": "Trial Reel: il contenuto viene mostrato prima a chi non ti segue, per capire se funziona con un pubblico nuovo.",
+      "fonte": "https://creators.instagram.com/",
+      "tipo": "ufficiale"
+    },
+    {
+      "id": "segnali",
+      "testo": "I segnali che contano di più sono tempo di visione, like e invii; i like pesano un po' di più per i follower, gli invii per chi non ti segue.",
+      "fonte": "https://www.instagram.com/mosseri/",
+      "tipo": "dichiarazione di Mosseri"
+    },
+    {
+      "id": "rapporti",
+      "testo": "Contano i rapporti (per esempio invii diviso copertura), non i numeri assoluti.",
+      "fonte": "https://www.instagram.com/mosseri/",
+      "tipo": "dichiarazione di Mosseri"
+    },
+    {
+      "id": "hashtag-copertura",
+      "testo": "Gli hashtag aiutano a capire di cosa parla un post, ma non aumentano la copertura.",
+      "fonte": "https://www.instagram.com/mosseri/",
+      "tipo": "dichiarazione di Mosseri"
+    },
+    {
+      "id": "spontaneo",
+      "testo": "Si distingue chi è vero, trasparente e costante: con lo stile «Spontaneo», preferire contenuti veri e imperfetti a quelli patinati.",
+      "fonte": "https://www.instagram.com/mosseri/",
+      "tipo": "dichiarazione di Mosseri"
+    },
+    {
+      "id": "musica-carosello",
+      "testo": "Aggiungere musica a un carosello lo rende idoneo anche alla scheda Reels.",
+      "fonte": "https://www.instagram.com/mosseri/",
+      "tipo": "dichiarazione di Mosseri"
+    }
+  ],
+  "regole_categoria": [
+    {
+      "categoria": "alcolici",
+      "titolo": "Regole per bar, barman e discoteca",
+      "regola": "Contenuti rivolti solo a un pubblico maggiorenne. Nessun invito a bere molto, a bere in fretta o a mettersi alla guida dopo aver bevuto. Il racconto punta su atmosfera, tecnica, musica, ospiti, staff e dietro le quinte. Le bevande analcoliche si trattano con la stessa cura.",
+      "fonte": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2001-03-30;125",
+      "fonte_nome": "Legge 30 marzo 2001, n. 125 (legge quadro in materia di alcol)",
+      "tipo": "norma italiana"
+    },
+    {
+      "categoria": "alcolici",
+      "titolo": "Pubblicità delle bevande alcoliche",
+      "regola": "La comunicazione commerciale sulle bevande alcoliche non deve suggerire un consumo eccessivo, non deve associare il bere alla guida e non deve rivolgersi ai minori.",
+      "fonte": "https://www.iap.it/codice/",
+      "fonte_nome": "Codice di autodisciplina della comunicazione commerciale (IAP)",
+      "tipo": "autodisciplina"
+    },
+    {
+      "categoria": "lusso",
+      "titolo": "Regole per brand di lusso e ristoranti di alta cucina",
+      "regola": "Tono elegante e misurato. Nessuna offerta, nessuno sconto, nessuna promozione aggressiva o urgenza. Si raccontano artigianalità, materiali, storia, persone e processo con dietro le quinte veri. Lo stile predefinito è «Curato», ma si propone anche una versione «Spontaneo».",
+      "fonte": "https://www.iap.it/codice/",
+      "fonte_nome": "Codice di autodisciplina della comunicazione commerciale (IAP)",
+      "tipo": "autodisciplina"
+    },
+    {
+      "categoria": "sanitario",
+      "titolo": "Regole per fisioterapia, dentista, studio medico, psicologo, osteopata, nutrizionista, farmacia, veterinario, medicina estetica",
+      "regola": "I contenuti devono essere informativi ed educativi, mai attrattivi o suggestivi: niente promesse di guarigione o di risultati, niente aggettivi come «miracoloso», «garantito», «definitivo», niente prezzi scontati, offerte o urgenza, niente prima e dopo, niente testimonianze o pazienti riconoscibili, niente diagnosi o consigli personalizzati. Solo informazione generale con l'invito a rivolgersi a un professionista.",
+      "fonte": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2018-12-30;145",
+      "fonte_nome": "Legge 30 dicembre 2018, n. 145, art. 1 comma 525",
+      "tipo": "norma italiana"
+    },
+    {
+      "categoria": "sanitario",
+      "titolo": "Codici deontologici degli ordini professionali",
+      "regola": "Ogni professione sanitaria ha un codice deontologico che regola la pubblicità e l'informazione. Prima di pubblicare un contenuto, verifica le regole del tuo Ordine professionale.",
+      "fonte": "https://www.fnomceo.it/",
+      "fonte_nome": "FNOMCeO — Federazione nazionale degli Ordini dei medici",
+      "tipo": "codice deontologico"
+    }
+  ],
+  "regole_dell_app": [
+    {
+      "id": "elemento-unico",
+      "testo": "Ogni idea deve contenere un elemento che solo l'autore può fare (esperienza, volto, voce, dati propri, dietro le quinte).",
+      "fonte": "Regola di questa app",
+      "tipo": "regola dell'app"
+    },
+    {
+      "id": "niente-promesse",
+      "testo": "Nessuna promessa di viralità o di risultati garantiti.",
+      "fonte": "Regola di questa app",
+      "tipo": "regola dell'app"
+    },
+    {
+      "id": "niente-inganni",
+      "testo": "Nessuna idea che inviti a comprare like, follower o commenti, o a usare tecniche ingannevoli.",
+      "fonte": "Regola di questa app",
+      "tipo": "regola dell'app"
+    },
+    {
+      "id": "elemento-concreto",
+      "testo": "Ogni titolo e ogni descrizione contengono almeno un elemento concreto del pacchetto settore: un prodotto, un problema, un mito o un momento dell'anno.",
+      "fonte": "Regola di questa app",
+      "tipo": "regola dell'app"
+    },
+    {
+      "id": "specificita",
+      "testo": "Un'idea che andrebbe bene per qualsiasi settore prende un punteggio di specificità basso e viene scartata.",
+      "fonte": "Regola di questa app",
+      "tipo": "regola dell'app"
+    }
+  ]
+}
